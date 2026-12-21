@@ -1,0 +1,707 @@
+{
+ "set": "medqa",
+ "n": 100,
+ "items": [
+  {
+   "id": "medqa-55",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 55",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-268",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 268",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-287",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 287",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-325",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 325",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-242",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 242",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-127",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 127",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-65",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 65",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-138",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 138",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-156",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 156",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-64",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 64",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-308",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 308",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-299",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 299",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-284",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 284",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-206",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 206",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-211",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 211",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-46",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 46",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-135",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 135",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-396",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 396",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-106",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 106",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-393",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 393",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-139",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 139",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-0",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 0",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-328",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 328",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-58",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 58",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-146",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 146",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-298",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 298",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-316",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 316",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-72",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 72",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-143",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 143",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-245",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 245",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-297",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 297",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-81",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 81",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-255",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 255",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-292",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 292",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-103",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 103",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-241",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 241",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-108",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 108",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-26",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 26",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-343",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 343",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-207",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 207",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-74",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 74",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-180",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 180",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-339",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 339",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-356",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 356",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-323",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 323",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-2",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 2",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-152",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 152",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-133",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 133",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-102",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 102",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-285",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 285",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-398",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 398",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-291",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 291",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-77",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 77",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-45",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 45",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-295",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 295",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-183",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 183",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-293",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 293",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-126",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 126",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-1",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 1",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-107",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 107",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-358",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 358",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-335",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 335",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-131",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 131",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-99",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 99",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-194",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 194",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-7",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 7",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-351",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 351",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-164",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 164",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-47",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 47",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-51",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 51",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-10",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 10",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-306",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 306",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-56",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 56",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-67",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 67",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-59",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 59",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-390",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 390",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-27",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 27",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-290",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 290",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-83",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 83",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-17",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 17",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-34",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 34",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-48",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 48",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-395",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 395",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-254",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 254",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-44",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 44",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-345",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 345",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-322",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 322",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-212",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 212",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-223",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 223",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-269",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 269",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-33",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 33",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "medqa-246",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 246",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-95",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 95",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-394",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 394",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-167",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 167",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-87",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 87",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "medqa-229",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 229",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-200",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 200",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "medqa-3",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 3",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "medqa-109",
+   "source": "GBaker/MedQA-USMLE-4-options default test row 109",
+   "gold": {
+    "answer": "B"
+   }
+  }
+ ],
+ "question_definitions": "per item (the question text is the dataset item itself); fetch with the build script"
+}

@@ -1,0 +1,707 @@
+{
+ "set": "csqa",
+ "n": 100,
+ "items": [
+  {
+   "id": "csqa-306",
+   "source": "tau/commonsense_qa default validation row 306",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-162",
+   "source": "tau/commonsense_qa default validation row 162",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-149",
+   "source": "tau/commonsense_qa default validation row 149",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-31",
+   "source": "tau/commonsense_qa default validation row 31",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-69",
+   "source": "tau/commonsense_qa default validation row 69",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-334",
+   "source": "tau/commonsense_qa default validation row 334",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-207",
+   "source": "tau/commonsense_qa default validation row 207",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-320",
+   "source": "tau/commonsense_qa default validation row 320",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-353",
+   "source": "tau/commonsense_qa default validation row 353",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-142",
+   "source": "tau/commonsense_qa default validation row 142",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-366",
+   "source": "tau/commonsense_qa default validation row 366",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-113",
+   "source": "tau/commonsense_qa default validation row 113",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-9",
+   "source": "tau/commonsense_qa default validation row 9",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-265",
+   "source": "tau/commonsense_qa default validation row 265",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-343",
+   "source": "tau/commonsense_qa default validation row 343",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-27",
+   "source": "tau/commonsense_qa default validation row 27",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-337",
+   "source": "tau/commonsense_qa default validation row 337",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-76",
+   "source": "tau/commonsense_qa default validation row 76",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-6",
+   "source": "tau/commonsense_qa default validation row 6",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-122",
+   "source": "tau/commonsense_qa default validation row 122",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-359",
+   "source": "tau/commonsense_qa default validation row 359",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-5",
+   "source": "tau/commonsense_qa default validation row 5",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-303",
+   "source": "tau/commonsense_qa default validation row 303",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-82",
+   "source": "tau/commonsense_qa default validation row 82",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-183",
+   "source": "tau/commonsense_qa default validation row 183",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-159",
+   "source": "tau/commonsense_qa default validation row 159",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-45",
+   "source": "tau/commonsense_qa default validation row 45",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-340",
+   "source": "tau/commonsense_qa default validation row 340",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-188",
+   "source": "tau/commonsense_qa default validation row 188",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-62",
+   "source": "tau/commonsense_qa default validation row 62",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-152",
+   "source": "tau/commonsense_qa default validation row 152",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-151",
+   "source": "tau/commonsense_qa default validation row 151",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-100",
+   "source": "tau/commonsense_qa default validation row 100",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-48",
+   "source": "tau/commonsense_qa default validation row 48",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-24",
+   "source": "tau/commonsense_qa default validation row 24",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-21",
+   "source": "tau/commonsense_qa default validation row 21",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-44",
+   "source": "tau/commonsense_qa default validation row 44",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-161",
+   "source": "tau/commonsense_qa default validation row 161",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-158",
+   "source": "tau/commonsense_qa default validation row 158",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-393",
+   "source": "tau/commonsense_qa default validation row 393",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-123",
+   "source": "tau/commonsense_qa default validation row 123",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-276",
+   "source": "tau/commonsense_qa default validation row 276",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-373",
+   "source": "tau/commonsense_qa default validation row 373",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-212",
+   "source": "tau/commonsense_qa default validation row 212",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-227",
+   "source": "tau/commonsense_qa default validation row 227",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-37",
+   "source": "tau/commonsense_qa default validation row 37",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-228",
+   "source": "tau/commonsense_qa default validation row 228",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-92",
+   "source": "tau/commonsense_qa default validation row 92",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-171",
+   "source": "tau/commonsense_qa default validation row 171",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-218",
+   "source": "tau/commonsense_qa default validation row 218",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-0",
+   "source": "tau/commonsense_qa default validation row 0",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-233",
+   "source": "tau/commonsense_qa default validation row 233",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-19",
+   "source": "tau/commonsense_qa default validation row 19",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-30",
+   "source": "tau/commonsense_qa default validation row 30",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-137",
+   "source": "tau/commonsense_qa default validation row 137",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-121",
+   "source": "tau/commonsense_qa default validation row 121",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-39",
+   "source": "tau/commonsense_qa default validation row 39",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-70",
+   "source": "tau/commonsense_qa default validation row 70",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-291",
+   "source": "tau/commonsense_qa default validation row 291",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-293",
+   "source": "tau/commonsense_qa default validation row 293",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-165",
+   "source": "tau/commonsense_qa default validation row 165",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-169",
+   "source": "tau/commonsense_qa default validation row 169",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-327",
+   "source": "tau/commonsense_qa default validation row 327",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-350",
+   "source": "tau/commonsense_qa default validation row 350",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-7",
+   "source": "tau/commonsense_qa default validation row 7",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-287",
+   "source": "tau/commonsense_qa default validation row 287",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-225",
+   "source": "tau/commonsense_qa default validation row 225",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-328",
+   "source": "tau/commonsense_qa default validation row 328",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-97",
+   "source": "tau/commonsense_qa default validation row 97",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-38",
+   "source": "tau/commonsense_qa default validation row 38",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-43",
+   "source": "tau/commonsense_qa default validation row 43",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-333",
+   "source": "tau/commonsense_qa default validation row 333",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-195",
+   "source": "tau/commonsense_qa default validation row 195",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-395",
+   "source": "tau/commonsense_qa default validation row 395",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-215",
+   "source": "tau/commonsense_qa default validation row 215",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-311",
+   "source": "tau/commonsense_qa default validation row 311",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-364",
+   "source": "tau/commonsense_qa default validation row 364",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-335",
+   "source": "tau/commonsense_qa default validation row 335",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-17",
+   "source": "tau/commonsense_qa default validation row 17",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-200",
+   "source": "tau/commonsense_qa default validation row 200",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-367",
+   "source": "tau/commonsense_qa default validation row 367",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-89",
+   "source": "tau/commonsense_qa default validation row 89",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-85",
+   "source": "tau/commonsense_qa default validation row 85",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-256",
+   "source": "tau/commonsense_qa default validation row 256",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-247",
+   "source": "tau/commonsense_qa default validation row 247",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-12",
+   "source": "tau/commonsense_qa default validation row 12",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-130",
+   "source": "tau/commonsense_qa default validation row 130",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-252",
+   "source": "tau/commonsense_qa default validation row 252",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "csqa-78",
+   "source": "tau/commonsense_qa default validation row 78",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-75",
+   "source": "tau/commonsense_qa default validation row 75",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-292",
+   "source": "tau/commonsense_qa default validation row 292",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-80",
+   "source": "tau/commonsense_qa default validation row 80",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-194",
+   "source": "tau/commonsense_qa default validation row 194",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-384",
+   "source": "tau/commonsense_qa default validation row 384",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-160",
+   "source": "tau/commonsense_qa default validation row 160",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "csqa-345",
+   "source": "tau/commonsense_qa default validation row 345",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-120",
+   "source": "tau/commonsense_qa default validation row 120",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "csqa-196",
+   "source": "tau/commonsense_qa default validation row 196",
+   "gold": {
+    "answer": "E"
+   }
+  },
+  {
+   "id": "csqa-90",
+   "source": "tau/commonsense_qa default validation row 90",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "csqa-286",
+   "source": "tau/commonsense_qa default validation row 286",
+   "gold": {
+    "answer": "A"
+   }
+  }
+ ],
+ "question_definitions": "per item (the question text is the dataset item itself); fetch with the build script"
+}

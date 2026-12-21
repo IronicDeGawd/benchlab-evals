@@ -1,0 +1,707 @@
+{
+ "set": "logiqa",
+ "n": 100,
+ "items": [
+  {
+   "id": "logiqa-387",
+   "source": "datatune/LogiQA2.0 default test row 387",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-124",
+   "source": "datatune/LogiQA2.0 default test row 124",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-113",
+   "source": "datatune/LogiQA2.0 default test row 113",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-102",
+   "source": "datatune/LogiQA2.0 default test row 102",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-32",
+   "source": "datatune/LogiQA2.0 default test row 32",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-141",
+   "source": "datatune/LogiQA2.0 default test row 141",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-375",
+   "source": "datatune/LogiQA2.0 default test row 375",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-155",
+   "source": "datatune/LogiQA2.0 default test row 155",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-82",
+   "source": "datatune/LogiQA2.0 default test row 82",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-260",
+   "source": "datatune/LogiQA2.0 default test row 260",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-148",
+   "source": "datatune/LogiQA2.0 default test row 148",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-364",
+   "source": "datatune/LogiQA2.0 default test row 364",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-213",
+   "source": "datatune/LogiQA2.0 default test row 213",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-7",
+   "source": "datatune/LogiQA2.0 default test row 7",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-19",
+   "source": "datatune/LogiQA2.0 default test row 19",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-250",
+   "source": "datatune/LogiQA2.0 default test row 250",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-134",
+   "source": "datatune/LogiQA2.0 default test row 134",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-87",
+   "source": "datatune/LogiQA2.0 default test row 87",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-89",
+   "source": "datatune/LogiQA2.0 default test row 89",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-161",
+   "source": "datatune/LogiQA2.0 default test row 161",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-99",
+   "source": "datatune/LogiQA2.0 default test row 99",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-355",
+   "source": "datatune/LogiQA2.0 default test row 355",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-22",
+   "source": "datatune/LogiQA2.0 default test row 22",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-317",
+   "source": "datatune/LogiQA2.0 default test row 317",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-328",
+   "source": "datatune/LogiQA2.0 default test row 328",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-125",
+   "source": "datatune/LogiQA2.0 default test row 125",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-251",
+   "source": "datatune/LogiQA2.0 default test row 251",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-223",
+   "source": "datatune/LogiQA2.0 default test row 223",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-383",
+   "source": "datatune/LogiQA2.0 default test row 383",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-205",
+   "source": "datatune/LogiQA2.0 default test row 205",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-399",
+   "source": "datatune/LogiQA2.0 default test row 399",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-295",
+   "source": "datatune/LogiQA2.0 default test row 295",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-157",
+   "source": "datatune/LogiQA2.0 default test row 157",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-219",
+   "source": "datatune/LogiQA2.0 default test row 219",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-366",
+   "source": "datatune/LogiQA2.0 default test row 366",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-1",
+   "source": "datatune/LogiQA2.0 default test row 1",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-103",
+   "source": "datatune/LogiQA2.0 default test row 103",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-176",
+   "source": "datatune/LogiQA2.0 default test row 176",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-377",
+   "source": "datatune/LogiQA2.0 default test row 377",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-319",
+   "source": "datatune/LogiQA2.0 default test row 319",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-6",
+   "source": "datatune/LogiQA2.0 default test row 6",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-160",
+   "source": "datatune/LogiQA2.0 default test row 160",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-313",
+   "source": "datatune/LogiQA2.0 default test row 313",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-218",
+   "source": "datatune/LogiQA2.0 default test row 218",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-318",
+   "source": "datatune/LogiQA2.0 default test row 318",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-331",
+   "source": "datatune/LogiQA2.0 default test row 331",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-193",
+   "source": "datatune/LogiQA2.0 default test row 193",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-326",
+   "source": "datatune/LogiQA2.0 default test row 326",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-277",
+   "source": "datatune/LogiQA2.0 default test row 277",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-358",
+   "source": "datatune/LogiQA2.0 default test row 358",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-68",
+   "source": "datatune/LogiQA2.0 default test row 68",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-88",
+   "source": "datatune/LogiQA2.0 default test row 88",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-338",
+   "source": "datatune/LogiQA2.0 default test row 338",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-132",
+   "source": "datatune/LogiQA2.0 default test row 132",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-166",
+   "source": "datatune/LogiQA2.0 default test row 166",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-259",
+   "source": "datatune/LogiQA2.0 default test row 259",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-299",
+   "source": "datatune/LogiQA2.0 default test row 299",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-194",
+   "source": "datatune/LogiQA2.0 default test row 194",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-254",
+   "source": "datatune/LogiQA2.0 default test row 254",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-307",
+   "source": "datatune/LogiQA2.0 default test row 307",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-50",
+   "source": "datatune/LogiQA2.0 default test row 50",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-177",
+   "source": "datatune/LogiQA2.0 default test row 177",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-296",
+   "source": "datatune/LogiQA2.0 default test row 296",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-253",
+   "source": "datatune/LogiQA2.0 default test row 253",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-268",
+   "source": "datatune/LogiQA2.0 default test row 268",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-49",
+   "source": "datatune/LogiQA2.0 default test row 49",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-5",
+   "source": "datatune/LogiQA2.0 default test row 5",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-95",
+   "source": "datatune/LogiQA2.0 default test row 95",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-222",
+   "source": "datatune/LogiQA2.0 default test row 222",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-244",
+   "source": "datatune/LogiQA2.0 default test row 244",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-207",
+   "source": "datatune/LogiQA2.0 default test row 207",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-12",
+   "source": "datatune/LogiQA2.0 default test row 12",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-348",
+   "source": "datatune/LogiQA2.0 default test row 348",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-289",
+   "source": "datatune/LogiQA2.0 default test row 289",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-360",
+   "source": "datatune/LogiQA2.0 default test row 360",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-388",
+   "source": "datatune/LogiQA2.0 default test row 388",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-389",
+   "source": "datatune/LogiQA2.0 default test row 389",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-240",
+   "source": "datatune/LogiQA2.0 default test row 240",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-230",
+   "source": "datatune/LogiQA2.0 default test row 230",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-288",
+   "source": "datatune/LogiQA2.0 default test row 288",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-94",
+   "source": "datatune/LogiQA2.0 default test row 94",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-3",
+   "source": "datatune/LogiQA2.0 default test row 3",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-394",
+   "source": "datatune/LogiQA2.0 default test row 394",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-271",
+   "source": "datatune/LogiQA2.0 default test row 271",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-97",
+   "source": "datatune/LogiQA2.0 default test row 97",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-273",
+   "source": "datatune/LogiQA2.0 default test row 273",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-334",
+   "source": "datatune/LogiQA2.0 default test row 334",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-393",
+   "source": "datatune/LogiQA2.0 default test row 393",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-350",
+   "source": "datatune/LogiQA2.0 default test row 350",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-83",
+   "source": "datatune/LogiQA2.0 default test row 83",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-170",
+   "source": "datatune/LogiQA2.0 default test row 170",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-231",
+   "source": "datatune/LogiQA2.0 default test row 231",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-397",
+   "source": "datatune/LogiQA2.0 default test row 397",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "logiqa-66",
+   "source": "datatune/LogiQA2.0 default test row 66",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-120",
+   "source": "datatune/LogiQA2.0 default test row 120",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-372",
+   "source": "datatune/LogiQA2.0 default test row 372",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "logiqa-362",
+   "source": "datatune/LogiQA2.0 default test row 362",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-79",
+   "source": "datatune/LogiQA2.0 default test row 79",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "logiqa-85",
+   "source": "datatune/LogiQA2.0 default test row 85",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "logiqa-26",
+   "source": "datatune/LogiQA2.0 default test row 26",
+   "gold": {
+    "answer": "D"
+   }
+  }
+ ],
+ "question_definitions": "per item (the question text is the dataset item itself); fetch with the build script"
+}

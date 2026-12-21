@@ -1,0 +1,9 @@
+{
+ "so-80019526": "negative: cached ORA-19011 string-buffer answer solves the same VARCHAR2 concat overflow (unmarked duplicate)",
+ "so-80017944": "negative: cached Snowflake multi-pattern REGEXP_REPLACE answer solves it (unmarked duplicate)",
+ "so-80018689": "positive: pairing looks wrong (copy text on image click vs multiline string literal)",
+ "so-80004333": "positive: pairing looks wrong (toggle tab panes vs innerHTML listeners)",
+ "so-80013269": "positive: pairing looks wrong (egui multiple files vs setting struct values)",
+ "so-80015656": "positive: pairing looks wrong (atomic unread update vs frequent record updates)",
+ "so-80012509": "positive: pairing looks wrong (JS scroll jump vs duplicate id names)"
+}

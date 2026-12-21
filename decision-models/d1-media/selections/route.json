@@ -1,0 +1,353 @@
+{
+ "set": "route",
+ "n": 80,
+ "items": [
+  {
+   "id": "rvl_00_00000_00487",
+   "source": "RVL-CDIP test, test-00000-of-00015.parquet row 487"
+  },
+  {
+   "id": "rvl_00_00000_01308",
+   "source": "RVL-CDIP test, test-00000-of-00015.parquet row 1308"
+  },
+  {
+   "id": "rvl_00_00000_02058",
+   "source": "RVL-CDIP test, test-00000-of-00015.parquet row 2058"
+  },
+  {
+   "id": "rvl_00_00000_02096",
+   "source": "RVL-CDIP test, test-00000-of-00015.parquet row 2096"
+  },
+  {
+   "id": "rvl_00_00000_00420",
+   "source": "RVL-CDIP test, test-00000-of-00015.parquet row 420"
+  },
+  {
+   "id": "rvl_01_00001_00762",
+   "source": "RVL-CDIP test, test-00001-of-00015.parquet row 762"
+  },
+  {
+   "id": "rvl_01_00001_02309",
+   "source": "RVL-CDIP test, test-00001-of-00015.parquet row 2309"
+  },
+  {
+   "id": "rvl_01_00001_02127",
+   "source": "RVL-CDIP test, test-00001-of-00015.parquet row 2127"
+  },
+  {
+   "id": "rvl_01_00001_01570",
+   "source": "RVL-CDIP test, test-00001-of-00015.parquet row 1570"
+  },
+  {
+   "id": "rvl_01_00001_02193",
+   "source": "RVL-CDIP test, test-00001-of-00015.parquet row 2193"
+  },
+  {
+   "id": "rvl_02_00002_01929",
+   "source": "RVL-CDIP test, test-00002-of-00015.parquet row 1929"
+  },
+  {
+   "id": "rvl_02_00002_01696",
+   "source": "RVL-CDIP test, test-00002-of-00015.parquet row 1696"
+  },
+  {
+   "id": "rvl_02_00002_02088",
+   "source": "RVL-CDIP test, test-00002-of-00015.parquet row 2088"
+  },
+  {
+   "id": "rvl_02_00002_01492",
+   "source": "RVL-CDIP test, test-00002-of-00015.parquet row 1492"
+  },
+  {
+   "id": "rvl_02_00002_00668",
+   "source": "RVL-CDIP test, test-00002-of-00015.parquet row 668"
+  },
+  {
+   "id": "rvl_03_00002_02212",
+   "source": "RVL-CDIP test, test-00002-of-00015.parquet row 2212"
+  },
+  {
+   "id": "rvl_03_00003_02050",
+   "source": "RVL-CDIP test, test-00003-of-00015.parquet row 2050"
+  },
+  {
+   "id": "rvl_03_00002_02532",
+   "source": "RVL-CDIP test, test-00002-of-00015.parquet row 2532"
+  },
+  {
+   "id": "rvl_03_00002_02655",
+   "source": "RVL-CDIP test, test-00002-of-00015.parquet row 2655"
+  },
+  {
+   "id": "rvl_03_00003_00711",
+   "source": "RVL-CDIP test, test-00003-of-00015.parquet row 711"
+  },
+  {
+   "id": "rvl_04_00003_02463",
+   "source": "RVL-CDIP test, test-00003-of-00015.parquet row 2463"
+  },
+  {
+   "id": "rvl_04_00004_01236",
+   "source": "RVL-CDIP test, test-00004-of-00015.parquet row 1236"
+  },
+  {
+   "id": "rvl_04_00003_02109",
+   "source": "RVL-CDIP test, test-00003-of-00015.parquet row 2109"
+  },
+  {
+   "id": "rvl_04_00004_01403",
+   "source": "RVL-CDIP test, test-00004-of-00015.parquet row 1403"
+  },
+  {
+   "id": "rvl_04_00004_00682",
+   "source": "RVL-CDIP test, test-00004-of-00015.parquet row 682"
+  },
+  {
+   "id": "rvl_05_00005_00095",
+   "source": "RVL-CDIP test, test-00005-of-00015.parquet row 95"
+  },
+  {
+   "id": "rvl_05_00005_00861",
+   "source": "RVL-CDIP test, test-00005-of-00015.parquet row 861"
+  },
+  {
+   "id": "rvl_05_00005_00264",
+   "source": "RVL-CDIP test, test-00005-of-00015.parquet row 264"
+  },
+  {
+   "id": "rvl_05_00005_00658",
+   "source": "RVL-CDIP test, test-00005-of-00015.parquet row 658"
+  },
+  {
+   "id": "rvl_05_00005_00694",
+   "source": "RVL-CDIP test, test-00005-of-00015.parquet row 694"
+  },
+  {
+   "id": "rvl_06_00006_00640",
+   "source": "RVL-CDIP test, test-00006-of-00015.parquet row 640"
+  },
+  {
+   "id": "rvl_06_00006_01202",
+   "source": "RVL-CDIP test, test-00006-of-00015.parquet row 1202"
+  },
+  {
+   "id": "rvl_06_00005_02078",
+   "source": "RVL-CDIP test, test-00005-of-00015.parquet row 2078"
+  },
+  {
+   "id": "rvl_06_00006_00493",
+   "source": "RVL-CDIP test, test-00006-of-00015.parquet row 493"
+  },
+  {
+   "id": "rvl_06_00005_02133",
+   "source": "RVL-CDIP test, test-00005-of-00015.parquet row 2133"
+  },
+  {
+   "id": "rvl_07_00007_01192",
+   "source": "RVL-CDIP test, test-00007-of-00015.parquet row 1192"
+  },
+  {
+   "id": "rvl_07_00007_01112",
+   "source": "RVL-CDIP test, test-00007-of-00015.parquet row 1112"
+  },
+  {
+   "id": "rvl_07_00007_00105",
+   "source": "RVL-CDIP test, test-00007-of-00015.parquet row 105"
+  },
+  {
+   "id": "rvl_07_00007_00087",
+   "source": "RVL-CDIP test, test-00007-of-00015.parquet row 87"
+  },
+  {
+   "id": "rvl_07_00007_00782",
+   "source": "RVL-CDIP test, test-00007-of-00015.parquet row 782"
+  },
+  {
+   "id": "rvl_08_00007_01950",
+   "source": "RVL-CDIP test, test-00007-of-00015.parquet row 1950"
+  },
+  {
+   "id": "rvl_08_00008_01071",
+   "source": "RVL-CDIP test, test-00008-of-00015.parquet row 1071"
+  },
+  {
+   "id": "rvl_08_00007_02638",
+   "source": "RVL-CDIP test, test-00007-of-00015.parquet row 2638"
+  },
+  {
+   "id": "rvl_08_00007_01474",
+   "source": "RVL-CDIP test, test-00007-of-00015.parquet row 1474"
+  },
+  {
+   "id": "rvl_08_00008_00216",
+   "source": "RVL-CDIP test, test-00008-of-00015.parquet row 216"
+  },
+  {
+   "id": "rvl_09_00009_00020",
+   "source": "RVL-CDIP test, test-00009-of-00015.parquet row 20"
+  },
+  {
+   "id": "rvl_09_00009_00419",
+   "source": "RVL-CDIP test, test-00009-of-00015.parquet row 419"
+  },
+  {
+   "id": "rvl_09_00009_00260",
+   "source": "RVL-CDIP test, test-00009-of-00015.parquet row 260"
+  },
+  {
+   "id": "rvl_09_00008_01569",
+   "source": "RVL-CDIP test, test-00008-of-00015.parquet row 1569"
+  },
+  {
+   "id": "rvl_09_00009_00164",
+   "source": "RVL-CDIP test, test-00009-of-00015.parquet row 164"
+  },
+  {
+   "id": "rvl_10_00010_00726",
+   "source": "RVL-CDIP test, test-00010-of-00015.parquet row 726"
+  },
+  {
+   "id": "rvl_10_00010_00598",
+   "source": "RVL-CDIP test, test-00010-of-00015.parquet row 598"
+  },
+  {
+   "id": "rvl_10_00010_00368",
+   "source": "RVL-CDIP test, test-00010-of-00015.parquet row 368"
+  },
+  {
+   "id": "rvl_10_00009_01470",
+   "source": "RVL-CDIP test, test-00009-of-00015.parquet row 1470"
+  },
+  {
+   "id": "rvl_10_00010_00069",
+   "source": "RVL-CDIP test, test-00010-of-00015.parquet row 69"
+  },
+  {
+   "id": "rvl_11_00011_00224",
+   "source": "RVL-CDIP test, test-00011-of-00015.parquet row 224"
+  },
+  {
+   "id": "rvl_11_00011_00161",
+   "source": "RVL-CDIP test, test-00011-of-00015.parquet row 161"
+  },
+  {
+   "id": "rvl_11_00010_02446",
+   "source": "RVL-CDIP test, test-00010-of-00015.parquet row 2446"
+  },
+  {
+   "id": "rvl_11_00011_00298",
+   "source": "RVL-CDIP test, test-00011-of-00015.parquet row 298"
+  },
+  {
+   "id": "rvl_11_00010_01875",
+   "source": "RVL-CDIP test, test-00010-of-00015.parquet row 1875"
+  },
+  {
+   "id": "rvl_12_00011_02305",
+   "source": "RVL-CDIP test, test-00011-of-00015.parquet row 2305"
+  },
+  {
+   "id": "rvl_12_00012_00229",
+   "source": "RVL-CDIP test, test-00012-of-00015.parquet row 229"
+  },
+  {
+   "id": "rvl_12_00011_02547",
+   "source": "RVL-CDIP test, test-00011-of-00015.parquet row 2547"
+  },
+  {
+   "id": "rvl_12_00012_00020",
+   "source": "RVL-CDIP test, test-00012-of-00015.parquet row 20"
+  },
+  {
+   "id": "rvl_12_00012_00040",
+   "source": "RVL-CDIP test, test-00012-of-00015.parquet row 40"
+  },
+  {
+   "id": "rvl_13_00012_00559",
+   "source": "RVL-CDIP test, test-00012-of-00015.parquet row 559"
+  },
+  {
+   "id": "rvl_13_00013_00147",
+   "source": "RVL-CDIP test, test-00013-of-00015.parquet row 147"
+  },
+  {
+   "id": "rvl_13_00012_01375",
+   "source": "RVL-CDIP test, test-00012-of-00015.parquet row 1375"
+  },
+  {
+   "id": "rvl_13_00012_00984",
+   "source": "RVL-CDIP test, test-00012-of-00015.parquet row 984"
+  },
+  {
+   "id": "rvl_13_00012_00656",
+   "source": "RVL-CDIP test, test-00012-of-00015.parquet row 656"
+  },
+  {
+   "id": "rvl_14_00013_02505",
+   "source": "RVL-CDIP test, test-00013-of-00015.parquet row 2505"
+  },
+  {
+   "id": "rvl_14_00013_00782",
+   "source": "RVL-CDIP test, test-00013-of-00015.parquet row 782"
+  },
+  {
+   "id": "rvl_14_00013_02120",
+   "source": "RVL-CDIP test, test-00013-of-00015.parquet row 2120"
+  },
+  {
+   "id": "rvl_14_00013_02287",
+   "source": "RVL-CDIP test, test-00013-of-00015.parquet row 2287"
+  },
+  {
+   "id": "rvl_14_00013_00945",
+   "source": "RVL-CDIP test, test-00013-of-00015.parquet row 945"
+  },
+  {
+   "id": "rvl_15_00014_02168",
+   "source": "RVL-CDIP test, test-00014-of-00015.parquet row 2168"
+  },
+  {
+   "id": "rvl_15_00014_01131",
+   "source": "RVL-CDIP test, test-00014-of-00015.parquet row 1131"
+  },
+  {
+   "id": "rvl_15_00014_00693",
+   "source": "RVL-CDIP test, test-00014-of-00015.parquet row 693"
+  },
+  {
+   "id": "rvl_15_00014_02065",
+   "source": "RVL-CDIP test, test-00014-of-00015.parquet row 2065"
+  },
+  {
+   "id": "rvl_15_00014_02116",
+   "source": "RVL-CDIP test, test-00014-of-00015.parquet row 2116"
+  }
+ ],
+ "question_definitions": [
+  {
+   "doc_type": {
+    "type": "choice",
+    "instructions": "What type of document is this?",
+    "criteria": {
+     "advertisement": null,
+     "budget": null,
+     "email": null,
+     "file folder": null,
+     "form": null,
+     "handwritten": null,
+     "invoice": null,
+     "letter": null,
+     "memo": null,
+     "news article": null,
+     "presentation": null,
+     "questionnaire": null,
+     "resume": null,
+     "scientific publication": null,
+     "scientific report": null,
+     "specification": null
+    }
+   }
+  }
+ ],
+ "labels": "not included: the labels come from the dataset itself; build_sets.py writes them into data/<set>/manifest.json when you fetch it"
+}

@@ -1,0 +1,714 @@
+{
+ "set": "boolq",
+ "n": 100,
+ "items": [
+  {
+   "id": "boolq-38",
+   "source": "google/boolq default validation row 38",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-345",
+   "source": "google/boolq default validation row 345",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-278",
+   "source": "google/boolq default validation row 278",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-258",
+   "source": "google/boolq default validation row 258",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-290",
+   "source": "google/boolq default validation row 290",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-148",
+   "source": "google/boolq default validation row 148",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-381",
+   "source": "google/boolq default validation row 381",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-161",
+   "source": "google/boolq default validation row 161",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-296",
+   "source": "google/boolq default validation row 296",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-238",
+   "source": "google/boolq default validation row 238",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-306",
+   "source": "google/boolq default validation row 306",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-168",
+   "source": "google/boolq default validation row 168",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-159",
+   "source": "google/boolq default validation row 159",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-40",
+   "source": "google/boolq default validation row 40",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-349",
+   "source": "google/boolq default validation row 349",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-225",
+   "source": "google/boolq default validation row 225",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-198",
+   "source": "google/boolq default validation row 198",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-89",
+   "source": "google/boolq default validation row 89",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-112",
+   "source": "google/boolq default validation row 112",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-73",
+   "source": "google/boolq default validation row 73",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-319",
+   "source": "google/boolq default validation row 319",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-154",
+   "source": "google/boolq default validation row 154",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-386",
+   "source": "google/boolq default validation row 386",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-331",
+   "source": "google/boolq default validation row 331",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-277",
+   "source": "google/boolq default validation row 277",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-283",
+   "source": "google/boolq default validation row 283",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-266",
+   "source": "google/boolq default validation row 266",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-380",
+   "source": "google/boolq default validation row 380",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-31",
+   "source": "google/boolq default validation row 31",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-116",
+   "source": "google/boolq default validation row 116",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-215",
+   "source": "google/boolq default validation row 215",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-359",
+   "source": "google/boolq default validation row 359",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-35",
+   "source": "google/boolq default validation row 35",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-179",
+   "source": "google/boolq default validation row 179",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-246",
+   "source": "google/boolq default validation row 246",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-288",
+   "source": "google/boolq default validation row 288",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-240",
+   "source": "google/boolq default validation row 240",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-303",
+   "source": "google/boolq default validation row 303",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-293",
+   "source": "google/boolq default validation row 293",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-174",
+   "source": "google/boolq default validation row 174",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-26",
+   "source": "google/boolq default validation row 26",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-333",
+   "source": "google/boolq default validation row 333",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-141",
+   "source": "google/boolq default validation row 141",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-248",
+   "source": "google/boolq default validation row 248",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-172",
+   "source": "google/boolq default validation row 172",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-244",
+   "source": "google/boolq default validation row 244",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-177",
+   "source": "google/boolq default validation row 177",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-108",
+   "source": "google/boolq default validation row 108",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-315",
+   "source": "google/boolq default validation row 315",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-348",
+   "source": "google/boolq default validation row 348",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-265",
+   "source": "google/boolq default validation row 265",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-150",
+   "source": "google/boolq default validation row 150",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-74",
+   "source": "google/boolq default validation row 74",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-329",
+   "source": "google/boolq default validation row 329",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-255",
+   "source": "google/boolq default validation row 255",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-32",
+   "source": "google/boolq default validation row 32",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-111",
+   "source": "google/boolq default validation row 111",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-317",
+   "source": "google/boolq default validation row 317",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-192",
+   "source": "google/boolq default validation row 192",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-257",
+   "source": "google/boolq default validation row 257",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-187",
+   "source": "google/boolq default validation row 187",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-365",
+   "source": "google/boolq default validation row 365",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-36",
+   "source": "google/boolq default validation row 36",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-8",
+   "source": "google/boolq default validation row 8",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-373",
+   "source": "google/boolq default validation row 373",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-61",
+   "source": "google/boolq default validation row 61",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-181",
+   "source": "google/boolq default validation row 181",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-200",
+   "source": "google/boolq default validation row 200",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-88",
+   "source": "google/boolq default validation row 88",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-326",
+   "source": "google/boolq default validation row 326",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-203",
+   "source": "google/boolq default validation row 203",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-358",
+   "source": "google/boolq default validation row 358",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-298",
+   "source": "google/boolq default validation row 298",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-107",
+   "source": "google/boolq default validation row 107",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-299",
+   "source": "google/boolq default validation row 299",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-123",
+   "source": "google/boolq default validation row 123",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-227",
+   "source": "google/boolq default validation row 227",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-371",
+   "source": "google/boolq default validation row 371",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-274",
+   "source": "google/boolq default validation row 274",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-368",
+   "source": "google/boolq default validation row 368",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-262",
+   "source": "google/boolq default validation row 262",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-142",
+   "source": "google/boolq default validation row 142",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-42",
+   "source": "google/boolq default validation row 42",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-205",
+   "source": "google/boolq default validation row 205",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-294",
+   "source": "google/boolq default validation row 294",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-271",
+   "source": "google/boolq default validation row 271",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-396",
+   "source": "google/boolq default validation row 396",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-143",
+   "source": "google/boolq default validation row 143",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-17",
+   "source": "google/boolq default validation row 17",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-130",
+   "source": "google/boolq default validation row 130",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-110",
+   "source": "google/boolq default validation row 110",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-366",
+   "source": "google/boolq default validation row 366",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-135",
+   "source": "google/boolq default validation row 135",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-236",
+   "source": "google/boolq default validation row 236",
+   "gold": {
+    "answer": false
+   }
+  },
+  {
+   "id": "boolq-372",
+   "source": "google/boolq default validation row 372",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-102",
+   "source": "google/boolq default validation row 102",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-384",
+   "source": "google/boolq default validation row 384",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-151",
+   "source": "google/boolq default validation row 151",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-295",
+   "source": "google/boolq default validation row 295",
+   "gold": {
+    "answer": true
+   }
+  },
+  {
+   "id": "boolq-223",
+   "source": "google/boolq default validation row 223",
+   "gold": {
+    "answer": false
+   }
+  }
+ ],
+ "question_definitions": [
+  {
+   "answer": {
+    "type": "noul",
+    "instructions": "Based on the passage, is the answer to the question yes?"
+   }
+  }
+ ]
+}

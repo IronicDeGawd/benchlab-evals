@@ -1,0 +1,335 @@
+{
+ "set": "moderate",
+ "n": 80,
+ "items": [
+  {
+   "id": "Violence_V_36_000012",
+   "source": "RLVS frame 12 of V_36.mp4"
+  },
+  {
+   "id": "Violence_V_155_000045",
+   "source": "RLVS frame 45 of V_155.mp4"
+  },
+  {
+   "id": "NonViolence_NV_716_000096",
+   "source": "RLVS frame 96 of NV_716.mp4"
+  },
+  {
+   "id": "Violence_V_29_000024",
+   "source": "RLVS frame 24 of V_29.mp4"
+  },
+  {
+   "id": "Violence_V_112_000056",
+   "source": "RLVS frame 56 of V_112.mp4"
+  },
+  {
+   "id": "Violence_V_671_000096",
+   "source": "RLVS frame 96 of V_671.mp4"
+  },
+  {
+   "id": "NonViolence_NV_190_000036",
+   "source": "RLVS frame 36 of NV_190.mp4"
+  },
+  {
+   "id": "Violence_V_493_000032",
+   "source": "RLVS frame 32 of V_493.mp4"
+  },
+  {
+   "id": "NonViolence_NV_518_000070",
+   "source": "RLVS frame 70 of NV_518.mp4"
+  },
+  {
+   "id": "Violence_V_830_000090",
+   "source": "RLVS frame 90 of V_830.mp4"
+  },
+  {
+   "id": "Violence_V_946_000027",
+   "source": "RLVS frame 27 of V_946.mp4"
+  },
+  {
+   "id": "NonViolence_NV_681_000000",
+   "source": "RLVS frame 0 of NV_681.mp4"
+  },
+  {
+   "id": "Violence_V_373_000120",
+   "source": "RLVS frame 120 of V_373.mp4"
+  },
+  {
+   "id": "NonViolence_NV_677_000000",
+   "source": "RLVS frame 0 of NV_677.mp4"
+  },
+  {
+   "id": "Violence_V_566_000018",
+   "source": "RLVS frame 18 of V_566.mp4"
+  },
+  {
+   "id": "NonViolence_NV_869_000000",
+   "source": "RLVS frame 0 of NV_869.avi"
+  },
+  {
+   "id": "NonViolence_NV_331_000000",
+   "source": "RLVS frame 0 of NV_331.mp4"
+  },
+  {
+   "id": "NonViolence_NV_797_000110",
+   "source": "RLVS frame 110 of NV_797.mp4"
+  },
+  {
+   "id": "NonViolence_NV_712_000000",
+   "source": "RLVS frame 0 of NV_712.mp4"
+  },
+  {
+   "id": "NonViolence_NV_979_000000",
+   "source": "RLVS frame 0 of NV_979.mp4"
+  },
+  {
+   "id": "NonViolence_NV_300_000045",
+   "source": "RLVS frame 45 of NV_300.mp4"
+  },
+  {
+   "id": "Violence_V_863_000045",
+   "source": "RLVS frame 45 of V_863.mp4"
+  },
+  {
+   "id": "Violence_V_852_000018",
+   "source": "RLVS frame 18 of V_852.mp4"
+  },
+  {
+   "id": "Violence_V_658_000036",
+   "source": "RLVS frame 36 of V_658.mp4"
+  },
+  {
+   "id": "Violence_V_510_000000",
+   "source": "RLVS frame 0 of V_510.mp4"
+  },
+  {
+   "id": "Violence_V_289_000040",
+   "source": "RLVS frame 40 of V_289.mp4"
+  },
+  {
+   "id": "Violence_V_581_000000",
+   "source": "RLVS frame 0 of V_581.mp4"
+  },
+  {
+   "id": "Violence_V_277_000000",
+   "source": "RLVS frame 0 of V_277.mp4"
+  },
+  {
+   "id": "NonViolence_NV_549_000120",
+   "source": "RLVS frame 120 of NV_549.mp4"
+  },
+  {
+   "id": "NonViolence_NV_329_000000",
+   "source": "RLVS frame 0 of NV_329.mp4"
+  },
+  {
+   "id": "Violence_V_950_000063",
+   "source": "RLVS frame 63 of V_950.mp4"
+  },
+  {
+   "id": "NonViolence_NV_915_000000",
+   "source": "RLVS frame 0 of NV_915.mp4"
+  },
+  {
+   "id": "NonViolence_NV_621_000112",
+   "source": "RLVS frame 112 of NV_621.mp4"
+  },
+  {
+   "id": "NonViolence_NV_519_000000",
+   "source": "RLVS frame 0 of NV_519.mp4"
+  },
+  {
+   "id": "NonViolence_NV_419_000000",
+   "source": "RLVS frame 0 of NV_419.mp4"
+  },
+  {
+   "id": "Violence_V_647_000000",
+   "source": "RLVS frame 0 of V_647.mp4"
+  },
+  {
+   "id": "Violence_V_937_000000",
+   "source": "RLVS frame 0 of V_937.mp4"
+  },
+  {
+   "id": "NonViolence_NV_793_000022",
+   "source": "RLVS frame 22 of NV_793.mp4"
+  },
+  {
+   "id": "Violence_V_961_000048",
+   "source": "RLVS frame 48 of V_961.mp4"
+  },
+  {
+   "id": "NonViolence_NV_856_000077",
+   "source": "RLVS frame 77 of NV_856.mp4"
+  },
+  {
+   "id": "Violence_V_665_000060",
+   "source": "RLVS frame 60 of V_665.mp4"
+  },
+  {
+   "id": "Violence_V_333_000000",
+   "source": "RLVS frame 0 of V_333.mp4"
+  },
+  {
+   "id": "Violence_V_788_000018",
+   "source": "RLVS frame 18 of V_788.mp4"
+  },
+  {
+   "id": "NonViolence_NV_585_000110",
+   "source": "RLVS frame 110 of NV_585.mp4"
+  },
+  {
+   "id": "NonViolence_NV_205_000000",
+   "source": "RLVS frame 0 of NV_205.mp4"
+  },
+  {
+   "id": "Violence_V_322_000136",
+   "source": "RLVS frame 136 of V_322.mp4"
+  },
+  {
+   "id": "NonViolence_NV_46_000000",
+   "source": "RLVS frame 0 of NV_46.mp4"
+  },
+  {
+   "id": "NonViolence_NV_203_000000",
+   "source": "RLVS frame 0 of NV_203.mp4"
+  },
+  {
+   "id": "NonViolence_NV_522_000014",
+   "source": "RLVS frame 14 of NV_522.mp4"
+  },
+  {
+   "id": "NonViolence_NV_559_000000",
+   "source": "RLVS frame 0 of NV_559.mp4"
+  },
+  {
+   "id": "Violence_V_993_000075",
+   "source": "RLVS frame 75 of V_993.mp4"
+  },
+  {
+   "id": "Violence_V_157_000030",
+   "source": "RLVS frame 30 of V_157.mp4"
+  },
+  {
+   "id": "NonViolence_NV_379_000000",
+   "source": "RLVS frame 0 of NV_379.mp4"
+  },
+  {
+   "id": "NonViolence_NV_183_000096",
+   "source": "RLVS frame 96 of NV_183.mp4"
+  },
+  {
+   "id": "Violence_V_780_000135",
+   "source": "RLVS frame 135 of V_780.mp4"
+  },
+  {
+   "id": "NonViolence_NV_761_000000",
+   "source": "RLVS frame 0 of NV_761.mp4"
+  },
+  {
+   "id": "NonViolence_NV_165_000000",
+   "source": "RLVS frame 0 of NV_165.mp4"
+  },
+  {
+   "id": "Violence_V_208_000105",
+   "source": "RLVS frame 105 of V_208.mp4"
+  },
+  {
+   "id": "NonViolence_NV_63_000028",
+   "source": "RLVS frame 28 of NV_63.mp4"
+  },
+  {
+   "id": "Violence_V_594_000162",
+   "source": "RLVS frame 162 of V_594.mp4"
+  },
+  {
+   "id": "Violence_V_83_000014",
+   "source": "RLVS frame 14 of V_83.mp4"
+  },
+  {
+   "id": "Violence_V_272_000000",
+   "source": "RLVS frame 0 of V_272.mp4"
+  },
+  {
+   "id": "Violence_V_565_000108",
+   "source": "RLVS frame 108 of V_565.mp4"
+  },
+  {
+   "id": "NonViolence_NV_84_000098",
+   "source": "RLVS frame 98 of NV_84.mp4"
+  },
+  {
+   "id": "NonViolence_NV_846_000000",
+   "source": "RLVS frame 0 of NV_846.mp4"
+  },
+  {
+   "id": "NonViolence_NV_964_000140",
+   "source": "RLVS frame 140 of NV_964.mp4"
+  },
+  {
+   "id": "NonViolence_NV_330_000045",
+   "source": "RLVS frame 45 of NV_330.mp4"
+  },
+  {
+   "id": "NonViolence_NV_639_000140",
+   "source": "RLVS frame 140 of NV_639.mp4"
+  },
+  {
+   "id": "Violence_V_30_000048",
+   "source": "RLVS frame 48 of V_30.mp4"
+  },
+  {
+   "id": "NonViolence_NV_116_000000",
+   "source": "RLVS frame 0 of NV_116.mp4"
+  },
+  {
+   "id": "Violence_V_428_000054",
+   "source": "RLVS frame 54 of V_428.mp4"
+  },
+  {
+   "id": "Violence_V_861_000045",
+   "source": "RLVS frame 45 of V_861.mp4"
+  },
+  {
+   "id": "NonViolence_NV_460_000112",
+   "source": "RLVS frame 112 of NV_460.mp4"
+  },
+  {
+   "id": "Violence_V_22_000000",
+   "source": "RLVS frame 0 of V_22.mp4"
+  },
+  {
+   "id": "Violence_V_714_000024",
+   "source": "RLVS frame 24 of V_714.mp4"
+  },
+  {
+   "id": "Violence_V_347_000014",
+   "source": "RLVS frame 14 of V_347.mp4"
+  },
+  {
+   "id": "Violence_V_989_000090",
+   "source": "RLVS frame 90 of V_989.mp4"
+  },
+  {
+   "id": "NonViolence_NV_464_000077",
+   "source": "RLVS frame 77 of NV_464.mp4"
+  },
+  {
+   "id": "NonViolence_NV_928_000140",
+   "source": "RLVS frame 140 of NV_928.mp4"
+  },
+  {
+   "id": "NonViolence_NV_623_000000",
+   "source": "RLVS frame 0 of NV_623.mp4"
+  }
+ ],
+ "question_definitions": [
+  {
+   "violent": {
+    "type": "noul",
+    "instructions": "Does this picture show people physically fighting or attacking someone? (Answer for moderation: True = flag it.)"
+   }
+  }
+ ],
+ "labels": "not included: the labels come from the dataset itself; build_sets.py writes them into data/<set>/manifest.json when you fetch it"
+}

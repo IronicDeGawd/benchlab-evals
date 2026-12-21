@@ -1,0 +1,10 @@
+STAGING-NOTES.md
+LICENSE-PROPOSAL.md
+.canary-id
+__pycache__/
+*.pyc
+.pytest_cache/
+context/
+.env*
+*.pem
+*.key

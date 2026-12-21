@@ -1,0 +1,43 @@
+diff --git a/roomsched/intervals.py b/roomsched/intervals.py
+index c3768fa..4cb40cc 100644
+--- a/roomsched/intervals.py
++++ b/roomsched/intervals.py
+@@ -18,14 +18,14 @@ class Interval:
+ 
+ def overlaps(a, b):
+     """True if the two intervals share at least one minute."""
+-    return a.start <= b.end and b.start <= a.end
++    return a.start < b.end and b.start < a.end
+ 
+ 
+ def merge(intervals):
+     """Collapse overlapping or touching intervals into a sorted list of blocks."""
+     out = []
+     for iv in sorted(intervals):
+-        if out and overlaps(out[-1], iv):
++        if out and (overlaps(out[-1], iv) or iv.start == out[-1].end):
+             last = out[-1]
+             out[-1] = Interval(last.start, max(last.end, iv.end))
+         else:
+diff --git a/roomsched/schedule.py b/roomsched/schedule.py
+index dfcc89b..5280344 100644
+--- a/roomsched/schedule.py
++++ b/roomsched/schedule.py
+@@ -21,6 +21,7 @@ class Booking:
+ class Schedule:
+     def __init__(self):
+         self._bookings = {}
++        self._next_id = 1
+ 
+     def __len__(self):
+         return len(self._bookings)
+@@ -34,7 +35,8 @@ class Schedule:
+         """Book [start, end). Raises Conflict if it overlaps an existing booking."""
+         iv = Interval(start, end)
+         self._check_free(iv)
+-        booking = Booking(len(self._bookings) + 1, title, iv)
++        booking = Booking(self._next_id, title, iv)
++        self._next_id += 1
+         self._bookings[booking.id] = booking
+         return booking
+ 

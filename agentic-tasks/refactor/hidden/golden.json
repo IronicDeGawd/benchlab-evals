@@ -1,0 +1,99 @@
+{
+ "sample": [
+  [
+   "sample.csv"
+  ],
+  0,
+  "Invoice INV-100\nCustomer: Acme Corp\nRegion: CA\n----------------------------------------------------\nSKU      Description             Qty          Total\nW-1      Widget                   10        $125.00\nG-7      Gadget, large             3      $3,149.97\nF-2      Granola bars             24         $42.00\n----------------------------------------------------\nSubtotal                                   $3,316.97\nDiscount (SAVE10)                           -$331.70\nTax (CA)                                     $213.69\nTotal                                      $3,198.96\n",
+  ""
+ ],
+ "sample_notax": [
+  [
+   "sample.csv",
+   "--no-tax"
+  ],
+  0,
+  "Invoice INV-100\nCustomer: Acme Corp\nRegion: CA\n----------------------------------------------------\nSKU      Description             Qty          Total\nW-1      Widget                   10        $125.00\nG-7      Gadget, large             3      $3,149.97\nF-2      Granola bars             24         $42.00\n----------------------------------------------------\nSubtotal                                   $3,316.97\nDiscount (SAVE10)                           -$331.70\nTotal                                      $2,985.27\n",
+  ""
+ ],
+ "ny": [
+  [
+   "ny.csv"
+  ],
+  0,
+  "Invoice INV-205\nCustomer: Bolt & Sons\nRegion: NY\n----------------------------------------------------\nSKU      Description             Qty          Total\nSH-1     Work shirt with a very   30        $600.00\nTL-9     Torque wrench             2        $178.20\nFD-3     Rations                  25          $8.25\n----------------------------------------------------\nSubtotal                                     $786.45\nDiscount (BULK)                             -$117.97\nTax (NY)                                       $6.06\nTotal                                        $674.54\n",
+  ""
+ ],
+ "ny_notax": [
+  [
+   "ny.csv",
+   "--no-tax"
+  ],
+  0,
+  "Invoice INV-205\nCustomer: Bolt & Sons\nRegion: NY\n----------------------------------------------------\nSKU      Description             Qty          Total\nSH-1     Work shirt with a very   30        $600.00\nTL-9     Torque wrench             2        $178.20\nFD-3     Rations                  25          $8.25\n----------------------------------------------------\nSubtotal                                     $786.45\nDiscount (BULK)                             -$117.97\nTotal                                        $668.48\n",
+  ""
+ ],
+ "or": [
+  [
+   "or.csv"
+  ],
+  0,
+  "Invoice INV-9\nCustomer: Zed\nRegion: OR\n----------------------------------------------------\nSKU      Description             Qty          Total\nA        Small thing               1          $2.50\n----------------------------------------------------\nSubtotal                                       $2.50\nDiscount (FLAT5)                              -$2.50\nTax (OR)                                       $0.00\nTotal                                          $0.00\n",
+  ""
+ ],
+ "nocust": [
+  [
+   "nocust.csv"
+  ],
+  1,
+  "",
+  "error: missing field: customer\n"
+ ],
+ "badqty": [
+  [
+   "badqty.csv"
+  ],
+  1,
+  "",
+  "error: line 6: bad quantity '0'\n"
+ ],
+ "badregion": [
+  [
+   "badregion.csv"
+  ],
+  1,
+  "",
+  "error: unknown region: ZZ\n"
+ ],
+ "badcode": [
+  [
+   "badcode.csv"
+  ],
+  1,
+  "",
+  "error: unknown discount code: NOPE\n"
+ ],
+ "missing": [
+  [
+   "nope.csv"
+  ],
+  1,
+  "",
+  "error: [Errno 2] No such file or directory: 'nope.csv'\n"
+ ],
+ "noargs": [
+  [],
+  2,
+  "",
+  "usage: billing FILE [--no-tax]\n"
+ ],
+ "two": [
+  [
+   "a",
+   "b"
+  ],
+  2,
+  "",
+  "usage: billing FILE [--no-tax]\n"
+ ]
+}

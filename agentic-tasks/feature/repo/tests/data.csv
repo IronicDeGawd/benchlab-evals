@@ -1,0 +1,5 @@
+id,name,status,qty
+1,widget,open,5
+2,gadget,closed,12
+3,gizmo,blocked,0
+4,"thing, big",open,7

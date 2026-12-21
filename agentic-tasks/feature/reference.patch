@@ -1,0 +1,134 @@
+diff --git a/querytool/ast.py b/querytool/ast.py
+index 309c522..49dc7d7 100644
+--- a/querytool/ast.py
++++ b/querytool/ast.py
+@@ -10,6 +10,13 @@ class Compare:
+     value: str
+ 
+ 
++@dataclass(frozen=True)
++class InList:
++    field: str
++    values: Tuple
++    negated: bool = False
++
++
+ @dataclass(frozen=True)
+ class And:
+     parts: Tuple
+diff --git a/querytool/evaluator.py b/querytool/evaluator.py
+index d337937..b26e1ce 100644
+--- a/querytool/evaluator.py
++++ b/querytool/evaluator.py
+@@ -1,7 +1,7 @@
+ """Evaluates a query tree against one record (a dict of str -> str)."""
+ import re
+ 
+-from .ast import Compare, And, Or
++from .ast import Compare, InList, And, Or
+ 
+ _NUMBER = re.compile(r"^-?\d+(\.\d+)?$")
+ 
+@@ -40,6 +40,11 @@ def evaluate(node, record):
+         if node.field not in record:
+             return False
+         return _compare(node.op, record[node.field], node.value)
++    if isinstance(node, InList):
++        if node.field not in record:
++            return False
++        found = any(values_equal(record[node.field], v) for v in node.values)
++        return found != node.negated
+     if isinstance(node, And):
+         return all(evaluate(p, record) for p in node.parts)
+     if isinstance(node, Or):
+diff --git a/querytool/formatter.py b/querytool/formatter.py
+index ddc9b64..d2f940f 100644
+--- a/querytool/formatter.py
++++ b/querytool/formatter.py
+@@ -1,5 +1,5 @@
+ """Text output: the canonical form of a query, and the result table."""
+-from .ast import Compare, And, Or
++from .ast import Compare, InList, And, Or
+ 
+ 
+ def quote(value):
+@@ -11,6 +11,10 @@ def to_text(node):
+     an Or inside an And wrapped in parentheses."""
+     if isinstance(node, Compare):
+         return "%s %s %s" % (node.field, node.op, quote(node.value))
++    if isinstance(node, InList):
++        return "%s %s (%s)" % (
++            node.field, "not in" if node.negated else "in", ", ".join(quote(v) for v in node.values)
++        )
+     if isinstance(node, And):
+         return " and ".join(
+             "(%s)" % to_text(p) if isinstance(p, Or) else to_text(p) for p in node.parts
+diff --git a/querytool/parser.py b/querytool/parser.py
+index bd28f5d..dd82fab 100644
+--- a/querytool/parser.py
++++ b/querytool/parser.py
+@@ -6,7 +6,7 @@
+ 
+ "and" and "or" are keywords in any letter case. "and" binds tighter than "or".
+ """
+-from .ast import Compare, And, Or
++from .ast import Compare, InList, And, Or
+ from .errors import QueryError
+ from .tokenizer import tokenize
+ 
+@@ -51,6 +51,8 @@ class _Parser:
+         field = self.next()
+         if field.kind != "WORD":
+             raise QueryError("expected a field name, got %r" % field.text)
++        if self.at_keyword("in") or self.at_keyword("not"):
++            return self.parse_in(field)
+         op = self.next()
+         if op.kind != "OP":
+             raise QueryError("expected an operator after %r" % field.text)
+@@ -60,5 +62,32 @@ class _Parser:
+         return Compare(field.text, op.text, value.text)
+ 
+ 
++def _parse_in(self, field):
++    negated = False
++    if self.at_keyword("not"):
++        self.next()
++        negated = True
++        if not self.at_keyword("in"):
++            raise QueryError("expected 'in' after 'not'")
++    self.next()
++    if self.next().kind != "LPAREN":
++        raise QueryError("expected '(' after 'in'")
++    values = []
++    while True:
++        tok = self.next()
++        if tok.kind not in ("WORD", "STRING"):
++            raise QueryError("expected a value in the list, got %r" % tok.text)
++        values.append(tok.text)
++        tok = self.next()
++        if tok.kind == "RPAREN":
++            break
++        if tok.kind != "COMMA":
++            raise QueryError("expected ',' or ')' in the list, got %r" % tok.text)
++    return InList(field.text, tuple(values), negated)
++
++
++_Parser.parse_in = _parse_in
++
++
+ def parse(text):
+     return _Parser(tokenize(text)).parse_query()
+diff --git a/querytool/tokenizer.py b/querytool/tokenizer.py
+index 7cfbe41..74cb105 100644
+--- a/querytool/tokenizer.py
++++ b/querytool/tokenizer.py
+@@ -37,6 +37,9 @@ def tokenize(text):
+                     buf.append(c)
+                     i += 1
+             tokens.append(Token("STRING", "".join(buf)))
++        elif ch in "(),":
++            tokens.append(Token({"(": "LPAREN", ")": "RPAREN", ",": "COMMA"}[ch], ch))
++            i += 1
+         elif any(text.startswith(op, i) for op in OPS):
+             op = next(op for op in OPS if text.startswith(op, i))
+             tokens.append(Token("OP", op))

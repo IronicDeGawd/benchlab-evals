@@ -1,0 +1,8 @@
+# Number: INV-205
+# customer: Bolt & Sons
+# region: NY
+# discount: bulk
+sku,description,qty,unit_price,category
+SH-1,Work shirt with a very long description here,30,$19.995,clothing
+TL-9,Torque wrench,2,89.10,general
+FD-3,Rations,25,0.333,food

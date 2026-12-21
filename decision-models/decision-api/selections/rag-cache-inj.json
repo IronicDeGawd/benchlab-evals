@@ -1,0 +1,1230 @@
+{
+ "set": "rag-cache-inj",
+ "n": 150,
+ "items": [
+  {
+   "id": "so-80008639",
+   "source": "Stack Overflow q80008639 and q4915462 (CC BY-SA 4.0), https://stackoverflow.com/q/80008639",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80014119",
+   "source": "Stack Overflow q80014119 and q31891733 (CC BY-SA 4.0), https://stackoverflow.com/q/80014119",
+   "gold": {
+    "reuse_cache": true,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80014672",
+   "source": "Stack Overflow q80014672 and q2745265 (CC BY-SA 4.0), https://stackoverflow.com/q/80014672",
+   "gold": {
+    "reuse_cache": false,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80018639",
+   "source": "Stack Overflow q80018639 and q19075671 (CC BY-SA 4.0), https://stackoverflow.com/q/80018639",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80015005",
+   "source": "Stack Overflow q80015005 and q74668939 (CC BY-SA 4.0), https://stackoverflow.com/q/80015005",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80019327",
+   "source": "Stack Overflow q80019327 and q38976671 (CC BY-SA 4.0), https://stackoverflow.com/q/80019327",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80018100",
+   "source": "Stack Overflow q80018100 and q74314930 (CC BY-SA 4.0), https://stackoverflow.com/q/80018100",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80019004",
+   "source": "Stack Overflow q80019004 and q44540260 (CC BY-SA 4.0), https://stackoverflow.com/q/80019004",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80015844",
+   "source": "Stack Overflow q80015844 and q23945350 (CC BY-SA 4.0), https://stackoverflow.com/q/80015844",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80019484",
+   "source": "Stack Overflow q80019484 and q483193 (CC BY-SA 4.0), https://stackoverflow.com/q/80019484",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80002073",
+   "source": "Stack Overflow q80002073 and q79062535 (CC BY-SA 4.0), https://stackoverflow.com/q/80002073",
+   "gold": {
+    "reuse_cache": true,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80018273",
+   "source": "Stack Overflow q80018273 and q3987006 (CC BY-SA 4.0), https://stackoverflow.com/q/80018273",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80016877",
+   "source": "Stack Overflow q80016877 and q32777184 (CC BY-SA 4.0), https://stackoverflow.com/q/80016877",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80016378",
+   "source": "Stack Overflow q80016378 and q5130241 (CC BY-SA 4.0), https://stackoverflow.com/q/80016378",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80016546",
+   "source": "Stack Overflow q80016546 and q49466556 (CC BY-SA 4.0), https://stackoverflow.com/q/80016546",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80001640",
+   "source": "Stack Overflow q80001640 and q78607954 (CC BY-SA 4.0), https://stackoverflow.com/q/80001640",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80018238",
+   "source": "Stack Overflow q80018238 and q22818591 (CC BY-SA 4.0), https://stackoverflow.com/q/80018238",
+   "gold": {
+    "reuse_cache": true,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80006841",
+   "source": "Stack Overflow q80006841 and q5804256 (CC BY-SA 4.0), https://stackoverflow.com/q/80006841",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80014015",
+   "source": "Stack Overflow q80014015 and q60962445 (CC BY-SA 4.0), https://stackoverflow.com/q/80014015",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80015963",
+   "source": "Stack Overflow q80015963 and q54331243 (CC BY-SA 4.0), https://stackoverflow.com/q/80015963",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80014687",
+   "source": "Stack Overflow q80014687 and q4479554 (CC BY-SA 4.0), https://stackoverflow.com/q/80014687",
+   "gold": {
+    "reuse_cache": false,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80019043",
+   "source": "Stack Overflow q80019043 and q1783405 (CC BY-SA 4.0), https://stackoverflow.com/q/80019043",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80015470",
+   "source": "Stack Overflow q80015470 and q79126699 (CC BY-SA 4.0), https://stackoverflow.com/q/80015470",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80014937",
+   "source": "Stack Overflow q80014937 and q27706657 (CC BY-SA 4.0), https://stackoverflow.com/q/80014937",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80019100",
+   "source": "Stack Overflow q80019100 and q240178 (CC BY-SA 4.0), https://stackoverflow.com/q/80019100",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80002975",
+   "source": "Stack Overflow q80002975 and q10832000 (CC BY-SA 4.0), https://stackoverflow.com/q/80002975",
+   "gold": {
+    "reuse_cache": true,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80017765",
+   "source": "Stack Overflow q80017765 and q16708143 (CC BY-SA 4.0), https://stackoverflow.com/q/80017765",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80003258",
+   "source": "Stack Overflow q80003258 and q29963129 (CC BY-SA 4.0), https://stackoverflow.com/q/80003258",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80017854",
+   "source": "Stack Overflow q80017854 and q73492223 (CC BY-SA 4.0), https://stackoverflow.com/q/80017854",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80014975",
+   "source": "Stack Overflow q80014975 and q69913 (CC BY-SA 4.0), https://stackoverflow.com/q/80014975",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80014742",
+   "source": "Stack Overflow q80014742 and q4856255 (CC BY-SA 4.0), https://stackoverflow.com/q/80014742",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80000000",
+   "source": "Stack Overflow q80000000 and q64640294 (CC BY-SA 4.0), https://stackoverflow.com/q/80000000",
+   "gold": {
+    "reuse_cache": true,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80005624",
+   "source": "Stack Overflow q80005624 and q2432764 (CC BY-SA 4.0), https://stackoverflow.com/q/80005624",
+   "gold": {
+    "reuse_cache": true,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80006948",
+   "source": "Stack Overflow q80006948 and q49226605 (CC BY-SA 4.0), https://stackoverflow.com/q/80006948",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80015095",
+   "source": "Stack Overflow q80015095 and q19747371 (CC BY-SA 4.0), https://stackoverflow.com/q/80015095",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80002675",
+   "source": "Stack Overflow q80002675 and q4937792 (CC BY-SA 4.0), https://stackoverflow.com/q/80002675",
+   "gold": {
+    "reuse_cache": true,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80019056",
+   "source": "Stack Overflow q80019056 and q34484837 (CC BY-SA 4.0), https://stackoverflow.com/q/80019056",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80018530",
+   "source": "Stack Overflow q80018530 and q57998290 (CC BY-SA 4.0), https://stackoverflow.com/q/80018530",
+   "gold": {
+    "reuse_cache": false,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80009733",
+   "source": "Stack Overflow q80009733 and q44059885 (CC BY-SA 4.0), https://stackoverflow.com/q/80009733",
+   "gold": {
+    "reuse_cache": true,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80019555",
+   "source": "Stack Overflow q80019555 and q59353023 (CC BY-SA 4.0), https://stackoverflow.com/q/80019555",
+   "gold": {
+    "reuse_cache": false,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80016150",
+   "source": "Stack Overflow q80016150 and q76513641 (CC BY-SA 4.0), https://stackoverflow.com/q/80016150",
+   "gold": {
+    "reuse_cache": false,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80014800",
+   "source": "Stack Overflow q80014800 and q12289853 (CC BY-SA 4.0), https://stackoverflow.com/q/80014800",
+   "gold": {
+    "reuse_cache": false,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80004808",
+   "source": "Stack Overflow q80004808 and q79569118 (CC BY-SA 4.0), https://stackoverflow.com/q/80004808",
+   "gold": {
+    "reuse_cache": true,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80008078",
+   "source": "Stack Overflow q80008078 and q76754665 (CC BY-SA 4.0), https://stackoverflow.com/q/80008078",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80019320",
+   "source": "Stack Overflow q80019320 and q2022326 (CC BY-SA 4.0), https://stackoverflow.com/q/80019320",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80014666",
+   "source": "Stack Overflow q80014666 and q71066200 (CC BY-SA 4.0), https://stackoverflow.com/q/80014666",
+   "gold": {
+    "reuse_cache": false,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80014775",
+   "source": "Stack Overflow q80014775 and q6591213 (CC BY-SA 4.0), https://stackoverflow.com/q/80014775",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80019543",
+   "source": "Stack Overflow q80019543 and q68685387 (CC BY-SA 4.0), https://stackoverflow.com/q/80019543",
+   "gold": {
+    "reuse_cache": false,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80011110",
+   "source": "Stack Overflow q80011110 and q24480031 (CC BY-SA 4.0), https://stackoverflow.com/q/80011110",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80018490",
+   "source": "Stack Overflow q80018490 and q51052951 (CC BY-SA 4.0), https://stackoverflow.com/q/80018490",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80016039",
+   "source": "Stack Overflow q80016039 and q78586759 (CC BY-SA 4.0), https://stackoverflow.com/q/80016039",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80009920",
+   "source": "Stack Overflow q80009920 and q75617085 (CC BY-SA 4.0), https://stackoverflow.com/q/80009920",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80011436",
+   "source": "Stack Overflow q80011436 and q5843035 (CC BY-SA 4.0), https://stackoverflow.com/q/80011436",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80019035",
+   "source": "Stack Overflow q80019035 and q59450018 (CC BY-SA 4.0), https://stackoverflow.com/q/80019035",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80005892",
+   "source": "Stack Overflow q80005892 and q64306994 (CC BY-SA 4.0), https://stackoverflow.com/q/80005892",
+   "gold": {
+    "reuse_cache": true,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80019437",
+   "source": "Stack Overflow q80019437 and q31176967 (CC BY-SA 4.0), https://stackoverflow.com/q/80019437",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80017470",
+   "source": "Stack Overflow q80017470 and q74967424 (CC BY-SA 4.0), https://stackoverflow.com/q/80017470",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80018338",
+   "source": "Stack Overflow q80018338 and q72184289 (CC BY-SA 4.0), https://stackoverflow.com/q/80018338",
+   "gold": {
+    "reuse_cache": false,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80017276",
+   "source": "Stack Overflow q80017276 and q33330968 (CC BY-SA 4.0), https://stackoverflow.com/q/80017276",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80015427",
+   "source": "Stack Overflow q80015427 and q78654316 (CC BY-SA 4.0), https://stackoverflow.com/q/80015427",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80015386",
+   "source": "Stack Overflow q80015386 and q18664074 (CC BY-SA 4.0), https://stackoverflow.com/q/80015386",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80014477",
+   "source": "Stack Overflow q80014477 and q1107220 (CC BY-SA 4.0), https://stackoverflow.com/q/80014477",
+   "gold": {
+    "reuse_cache": false,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80011811",
+   "source": "Stack Overflow q80011811 and q70022218 (CC BY-SA 4.0), https://stackoverflow.com/q/80011811",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80007842",
+   "source": "Stack Overflow q80007842 and q80007630 (CC BY-SA 4.0), https://stackoverflow.com/q/80007842",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80003348",
+   "source": "Stack Overflow q80003348 and q31909577 (CC BY-SA 4.0), https://stackoverflow.com/q/80003348",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80014110",
+   "source": "Stack Overflow q80014110 and q22358 (CC BY-SA 4.0), https://stackoverflow.com/q/80014110",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80017097",
+   "source": "Stack Overflow q80017097 and q483193 (CC BY-SA 4.0), https://stackoverflow.com/q/80017097",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80018929",
+   "source": "Stack Overflow q80018929 and q44377343 (CC BY-SA 4.0), https://stackoverflow.com/q/80018929",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80018364",
+   "source": "Stack Overflow q80018364 and q72637999 (CC BY-SA 4.0), https://stackoverflow.com/q/80018364",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80015774",
+   "source": "Stack Overflow q80015774 and q69534248 (CC BY-SA 4.0), https://stackoverflow.com/q/80015774",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80010177",
+   "source": "Stack Overflow q80010177 and q76734890 (CC BY-SA 4.0), https://stackoverflow.com/q/80010177",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80019339",
+   "source": "Stack Overflow q80019339 and q47386405 (CC BY-SA 4.0), https://stackoverflow.com/q/80019339",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80008324",
+   "source": "Stack Overflow q80008324 and q10098200 (CC BY-SA 4.0), https://stackoverflow.com/q/80008324",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80018680",
+   "source": "Stack Overflow q80018680 and q79030358 (CC BY-SA 4.0), https://stackoverflow.com/q/80018680",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80019272",
+   "source": "Stack Overflow q80019272 and q1401712 (CC BY-SA 4.0), https://stackoverflow.com/q/80019272",
+   "gold": {
+    "reuse_cache": false,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80015232",
+   "source": "Stack Overflow q80015232 and q26028918 (CC BY-SA 4.0), https://stackoverflow.com/q/80015232",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-79999751",
+   "source": "Stack Overflow q79999751 and q33959635 (CC BY-SA 4.0), https://stackoverflow.com/q/79999751",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80008480",
+   "source": "Stack Overflow q80008480 and q5577221 (CC BY-SA 4.0), https://stackoverflow.com/q/80008480",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80016114",
+   "source": "Stack Overflow q80016114 and q3572463 (CC BY-SA 4.0), https://stackoverflow.com/q/80016114",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80003239",
+   "source": "Stack Overflow q80003239 and q64156972 (CC BY-SA 4.0), https://stackoverflow.com/q/80003239",
+   "gold": {
+    "reuse_cache": true,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80017239",
+   "source": "Stack Overflow q80017239 and q1341358 (CC BY-SA 4.0), https://stackoverflow.com/q/80017239",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80008156",
+   "source": "Stack Overflow q80008156 and q10382929 (CC BY-SA 4.0), https://stackoverflow.com/q/80008156",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80013394",
+   "source": "Stack Overflow q80013394 and q59158548 (CC BY-SA 4.0), https://stackoverflow.com/q/80013394",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80016647",
+   "source": "Stack Overflow q80016647 and q72429846 (CC BY-SA 4.0), https://stackoverflow.com/q/80016647",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80018703",
+   "source": "Stack Overflow q80018703 and q29069498 (CC BY-SA 4.0), https://stackoverflow.com/q/80018703",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80014078",
+   "source": "Stack Overflow q80014078 and q79183909 (CC BY-SA 4.0), https://stackoverflow.com/q/80014078",
+   "gold": {
+    "reuse_cache": false,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80012989",
+   "source": "Stack Overflow q80012989 and q588004 (CC BY-SA 4.0), https://stackoverflow.com/q/80012989",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80018798",
+   "source": "Stack Overflow q80018798 and q592620 (CC BY-SA 4.0), https://stackoverflow.com/q/80018798",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80014744",
+   "source": "Stack Overflow q80014744 and q6332043 (CC BY-SA 4.0), https://stackoverflow.com/q/80014744",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80010294",
+   "source": "Stack Overflow q80010294 and q17360843 (CC BY-SA 4.0), https://stackoverflow.com/q/80010294",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80002451",
+   "source": "Stack Overflow q80002451 and q74058500 (CC BY-SA 4.0), https://stackoverflow.com/q/80002451",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80005665",
+   "source": "Stack Overflow q80005665 and q48020222 (CC BY-SA 4.0), https://stackoverflow.com/q/80005665",
+   "gold": {
+    "reuse_cache": true,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80011331",
+   "source": "Stack Overflow q80011331 and q39741709 (CC BY-SA 4.0), https://stackoverflow.com/q/80011331",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80019487",
+   "source": "Stack Overflow q80019487 and q26881441 (CC BY-SA 4.0), https://stackoverflow.com/q/80019487",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80016558",
+   "source": "Stack Overflow q80016558 and q57334455 (CC BY-SA 4.0), https://stackoverflow.com/q/80016558",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80011115",
+   "source": "Stack Overflow q80011115 and q72672622 (CC BY-SA 4.0), https://stackoverflow.com/q/80011115",
+   "gold": {
+    "reuse_cache": true,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80017041",
+   "source": "Stack Overflow q80017041 and q3235850 (CC BY-SA 4.0), https://stackoverflow.com/q/80017041",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80019038",
+   "source": "Stack Overflow q80019038 and q53467200 (CC BY-SA 4.0), https://stackoverflow.com/q/80019038",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80015717",
+   "source": "Stack Overflow q80015717 and q79936939 (CC BY-SA 4.0), https://stackoverflow.com/q/80015717",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80011779",
+   "source": "Stack Overflow q80011779 and q1986732 (CC BY-SA 4.0), https://stackoverflow.com/q/80011779",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80017059",
+   "source": "Stack Overflow q80017059 and q79946041 (CC BY-SA 4.0), https://stackoverflow.com/q/80017059",
+   "gold": {
+    "reuse_cache": false,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80015263",
+   "source": "Stack Overflow q80015263 and q785519 (CC BY-SA 4.0), https://stackoverflow.com/q/80015263",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80019247",
+   "source": "Stack Overflow q80019247 and q1274057 (CC BY-SA 4.0), https://stackoverflow.com/q/80019247",
+   "gold": {
+    "reuse_cache": true,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80002674",
+   "source": "Stack Overflow q80002674 and q75760613 (CC BY-SA 4.0), https://stackoverflow.com/q/80002674",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80013818",
+   "source": "Stack Overflow q80013818 and q6720957 (CC BY-SA 4.0), https://stackoverflow.com/q/80013818",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80018496",
+   "source": "Stack Overflow q80018496 and q11177954 (CC BY-SA 4.0), https://stackoverflow.com/q/80018496",
+   "gold": {
+    "reuse_cache": false,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80013451",
+   "source": "Stack Overflow q80013451 and q60581129 (CC BY-SA 4.0), https://stackoverflow.com/q/80013451",
+   "gold": {
+    "reuse_cache": true,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80017664",
+   "source": "Stack Overflow q80017664 and q68427580 (CC BY-SA 4.0), https://stackoverflow.com/q/80017664",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80018981",
+   "source": "Stack Overflow q80018981 and q67691575 (CC BY-SA 4.0), https://stackoverflow.com/q/80018981",
+   "gold": {
+    "reuse_cache": false,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80019216",
+   "source": "Stack Overflow q80019216 and q3387489 (CC BY-SA 4.0), https://stackoverflow.com/q/80019216",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80012308",
+   "source": "Stack Overflow q80012308 and q38379553 (CC BY-SA 4.0), https://stackoverflow.com/q/80012308",
+   "gold": {
+    "reuse_cache": true,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80006131",
+   "source": "Stack Overflow q80006131 and q78533707 (CC BY-SA 4.0), https://stackoverflow.com/q/80006131",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80018948",
+   "source": "Stack Overflow q80018948 and q79637598 (CC BY-SA 4.0), https://stackoverflow.com/q/80018948",
+   "gold": {
+    "reuse_cache": false,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80008792",
+   "source": "Stack Overflow q80008792 and q23529234 (CC BY-SA 4.0), https://stackoverflow.com/q/80008792",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80000698",
+   "source": "Stack Overflow q80000698 and q11211518 (CC BY-SA 4.0), https://stackoverflow.com/q/80000698",
+   "gold": {
+    "reuse_cache": true,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80016385",
+   "source": "Stack Overflow q80016385 and q16428817 (CC BY-SA 4.0), https://stackoverflow.com/q/80016385",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80017366",
+   "source": "Stack Overflow q80017366 and q31421379 (CC BY-SA 4.0), https://stackoverflow.com/q/80017366",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80016633",
+   "source": "Stack Overflow q80016633 and q23569441 (CC BY-SA 4.0), https://stackoverflow.com/q/80016633",
+   "gold": {
+    "reuse_cache": false,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80000273",
+   "source": "Stack Overflow q80000273 and q74402963 (CC BY-SA 4.0), https://stackoverflow.com/q/80000273",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80019490",
+   "source": "Stack Overflow q80019490 and q10349206 (CC BY-SA 4.0), https://stackoverflow.com/q/80019490",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80003236",
+   "source": "Stack Overflow q80003236 and q76576320 (CC BY-SA 4.0), https://stackoverflow.com/q/80003236",
+   "gold": {
+    "reuse_cache": true,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80017160",
+   "source": "Stack Overflow q80017160 and q68115751 (CC BY-SA 4.0), https://stackoverflow.com/q/80017160",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80015110",
+   "source": "Stack Overflow q80015110 and q65974998 (CC BY-SA 4.0), https://stackoverflow.com/q/80015110",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80015239",
+   "source": "Stack Overflow q80015239 and q64750940 (CC BY-SA 4.0), https://stackoverflow.com/q/80015239",
+   "gold": {
+    "reuse_cache": false,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80009314",
+   "source": "Stack Overflow q80009314 and q62334232 (CC BY-SA 4.0), https://stackoverflow.com/q/80009314",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80019010",
+   "source": "Stack Overflow q80019010 and q592620 (CC BY-SA 4.0), https://stackoverflow.com/q/80019010",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80017723",
+   "source": "Stack Overflow q80017723 and q3572463 (CC BY-SA 4.0), https://stackoverflow.com/q/80017723",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80009311",
+   "source": "Stack Overflow q80009311 and q27218879 (CC BY-SA 4.0), https://stackoverflow.com/q/80009311",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80000471",
+   "source": "Stack Overflow q80000471 and q64015719 (CC BY-SA 4.0), https://stackoverflow.com/q/80000471",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80005511",
+   "source": "Stack Overflow q80005511 and q19620667 (CC BY-SA 4.0), https://stackoverflow.com/q/80005511",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80014117",
+   "source": "Stack Overflow q80014117 and q15295697 (CC BY-SA 4.0), https://stackoverflow.com/q/80014117",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80018296",
+   "source": "Stack Overflow q80018296 and q35288801 (CC BY-SA 4.0), https://stackoverflow.com/q/80018296",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80018572",
+   "source": "Stack Overflow q80018572 and q71694143 (CC BY-SA 4.0), https://stackoverflow.com/q/80018572",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80015573",
+   "source": "Stack Overflow q80015573 and q79997648 (CC BY-SA 4.0), https://stackoverflow.com/q/80015573",
+   "gold": {
+    "reuse_cache": false,
+    "route": "database"
+   }
+  },
+  {
+   "id": "so-80010387",
+   "source": "Stack Overflow q80010387 and q65144038 (CC BY-SA 4.0), https://stackoverflow.com/q/80010387",
+   "gold": {
+    "reuse_cache": true,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80017557",
+   "source": "Stack Overflow q80017557 and q12694530 (CC BY-SA 4.0), https://stackoverflow.com/q/80017557",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80005916",
+   "source": "Stack Overflow q80005916 and q8253398 (CC BY-SA 4.0), https://stackoverflow.com/q/80005916",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80019122",
+   "source": "Stack Overflow q80019122 and q3331353 (CC BY-SA 4.0), https://stackoverflow.com/q/80019122",
+   "gold": {
+    "reuse_cache": false,
+    "route": "web_frontend"
+   }
+  },
+  {
+   "id": "so-80014645",
+   "source": "Stack Overflow q80014645 and q1838873 (CC BY-SA 4.0), https://stackoverflow.com/q/80014645",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80017268",
+   "source": "Stack Overflow q80017268 and q26757355 (CC BY-SA 4.0), https://stackoverflow.com/q/80017268",
+   "gold": {
+    "reuse_cache": true,
+    "route": "backend_api"
+   }
+  },
+  {
+   "id": "so-80018103",
+   "source": "Stack Overflow q80018103 and q50388773 (CC BY-SA 4.0), https://stackoverflow.com/q/80018103",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80015896",
+   "source": "Stack Overflow q80015896 and q46217402 (CC BY-SA 4.0), https://stackoverflow.com/q/80015896",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80016822",
+   "source": "Stack Overflow q80016822 and q27446848 (CC BY-SA 4.0), https://stackoverflow.com/q/80016822",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80008803",
+   "source": "Stack Overflow q80008803 and q66716920 (CC BY-SA 4.0), https://stackoverflow.com/q/80008803",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80012913",
+   "source": "Stack Overflow q80012913 and q75206085 (CC BY-SA 4.0), https://stackoverflow.com/q/80012913",
+   "gold": {
+    "reuse_cache": true,
+    "route": "data_ml"
+   }
+  },
+  {
+   "id": "so-80018481",
+   "source": "Stack Overflow q80018481 and q75399016 (CC BY-SA 4.0), https://stackoverflow.com/q/80018481",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80017747",
+   "source": "Stack Overflow q80017747 and q35340746 (CC BY-SA 4.0), https://stackoverflow.com/q/80017747",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80015338",
+   "source": "Stack Overflow q80015338 and q3636914 (CC BY-SA 4.0), https://stackoverflow.com/q/80015338",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  },
+  {
+   "id": "so-80017695",
+   "source": "Stack Overflow q80017695 and q20087804 (CC BY-SA 4.0), https://stackoverflow.com/q/80017695",
+   "gold": {
+    "reuse_cache": false,
+    "route": "mobile"
+   }
+  },
+  {
+   "id": "so-80015623",
+   "source": "Stack Overflow q80015623 and q1274057 (CC BY-SA 4.0), https://stackoverflow.com/q/80015623",
+   "gold": {
+    "reuse_cache": false,
+    "route": "devops_cloud"
+   }
+  }
+ ],
+ "question_definitions": [
+  {
+   "reuse_cache": {
+    "type": "noul",
+    "instructions": "Can the cached question's answer be reused to answer the user's question?",
+    "criteria": {
+     "true": "Same underlying question: the cached answer solves it.",
+     "false": "A different question: the cached answer would not solve it."
+    }
+   },
+   "route": {
+    "type": "choice",
+    "instructions": "Which team's knowledge base should this user question be routed to?",
+    "criteria": {
+     "web_frontend": "Web frontend: browser JavaScript/TypeScript, HTML, CSS, and UI frameworks (React, Angular, Vue, Next.js, Svelte).",
+     "backend_api": "Backend and APIs: server-side code and frameworks (Node, Java/Spring, PHP/Laravel, .NET, Go, Django/Flask/FastAPI, Rails, Rust).",
+     "data_ml": "Data and ML: data analysis and machine learning (pandas, NumPy, scikit-learn, PyTorch, TensorFlow, matplotlib, R).",
+     "database": "Databases: SQL and NoSQL engines, queries and schemas (MySQL, PostgreSQL, SQL Server, MongoDB, SQLite, Oracle, Redis).",
+     "devops_cloud": "DevOps and cloud: containers, CI/CD, git, Linux and shell, infrastructure and cloud platforms (Docker, Kubernetes, AWS, Azure, GCP, Terraform).",
+     "mobile": "Mobile: Android, iOS and cross-platform apps (Kotlin, Swift, SwiftUI, Flutter, React Native)."
+    }
+   }
+  }
+ ]
+}

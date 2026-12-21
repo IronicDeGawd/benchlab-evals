@@ -1,0 +1,385 @@
+{
+ "set": "inspect",
+ "n": 48,
+ "items": [
+  {
+   "id": "bottle_test_good_017",
+   "source": "MVTec AD test, bottle/test/good/017.png"
+  },
+  {
+   "id": "bottle_test_good_013",
+   "source": "MVTec AD test, bottle/test/good/013.png"
+  },
+  {
+   "id": "bottle_test_good_019",
+   "source": "MVTec AD test, bottle/test/good/019.png"
+  },
+  {
+   "id": "bottle_test_contamination_011",
+   "source": "MVTec AD test, bottle/test/contamination/011.png"
+  },
+  {
+   "id": "bottle_test_contamination_004",
+   "source": "MVTec AD test, bottle/test/contamination/004.png"
+  },
+  {
+   "id": "bottle_test_contamination_007",
+   "source": "MVTec AD test, bottle/test/contamination/007.png"
+  },
+  {
+   "id": "cable_test_good_049",
+   "source": "MVTec AD test, cable/test/good/049.png"
+  },
+  {
+   "id": "cable_test_good_031",
+   "source": "MVTec AD test, cable/test/good/031.png"
+  },
+  {
+   "id": "cable_test_good_048",
+   "source": "MVTec AD test, cable/test/good/048.png"
+  },
+  {
+   "id": "cable_test_missing_wire_003",
+   "source": "MVTec AD test, cable/test/missing_wire/003.png"
+  },
+  {
+   "id": "cable_test_cut_outer_insulation_006",
+   "source": "MVTec AD test, cable/test/cut_outer_insulation/006.png"
+  },
+  {
+   "id": "cable_test_combined_005",
+   "source": "MVTec AD test, cable/test/combined/005.png"
+  },
+  {
+   "id": "capsule_test_good_000",
+   "source": "MVTec AD test, capsule/test/good/000.png"
+  },
+  {
+   "id": "capsule_test_good_019",
+   "source": "MVTec AD test, capsule/test/good/019.png"
+  },
+  {
+   "id": "capsule_test_good_002",
+   "source": "MVTec AD test, capsule/test/good/002.png"
+  },
+  {
+   "id": "capsule_test_crack_014",
+   "source": "MVTec AD test, capsule/test/crack/014.png"
+  },
+  {
+   "id": "capsule_test_faulty_imprint_013",
+   "source": "MVTec AD test, capsule/test/faulty_imprint/013.png"
+  },
+  {
+   "id": "capsule_test_squeeze_015",
+   "source": "MVTec AD test, capsule/test/squeeze/015.png"
+  },
+  {
+   "id": "hazelnut_test_good_006",
+   "source": "MVTec AD test, hazelnut/test/good/006.png"
+  },
+  {
+   "id": "hazelnut_test_good_028",
+   "source": "MVTec AD test, hazelnut/test/good/028.png"
+  },
+  {
+   "id": "hazelnut_test_good_000",
+   "source": "MVTec AD test, hazelnut/test/good/000.png"
+  },
+  {
+   "id": "hazelnut_test_print_009",
+   "source": "MVTec AD test, hazelnut/test/print/009.png"
+  },
+  {
+   "id": "hazelnut_test_hole_005",
+   "source": "MVTec AD test, hazelnut/test/hole/005.png"
+  },
+  {
+   "id": "hazelnut_test_cut_008",
+   "source": "MVTec AD test, hazelnut/test/cut/008.png"
+  },
+  {
+   "id": "metal_nut_test_good_012",
+   "source": "MVTec AD test, metal_nut/test/good/012.png"
+  },
+  {
+   "id": "metal_nut_test_good_008",
+   "source": "MVTec AD test, metal_nut/test/good/008.png"
+  },
+  {
+   "id": "metal_nut_test_good_011",
+   "source": "MVTec AD test, metal_nut/test/good/011.png"
+  },
+  {
+   "id": "metal_nut_test_color_020",
+   "source": "MVTec AD test, metal_nut/test/color/020.png"
+  },
+  {
+   "id": "metal_nut_test_flip_001",
+   "source": "MVTec AD test, metal_nut/test/flip/001.png"
+  },
+  {
+   "id": "metal_nut_test_flip_018",
+   "source": "MVTec AD test, metal_nut/test/flip/018.png"
+  },
+  {
+   "id": "pill_test_good_020",
+   "source": "MVTec AD test, pill/test/good/020.png"
+  },
+  {
+   "id": "pill_test_good_002",
+   "source": "MVTec AD test, pill/test/good/002.png"
+  },
+  {
+   "id": "pill_test_good_023",
+   "source": "MVTec AD test, pill/test/good/023.png"
+  },
+  {
+   "id": "pill_test_crack_024",
+   "source": "MVTec AD test, pill/test/crack/024.png"
+  },
+  {
+   "id": "pill_test_color_022",
+   "source": "MVTec AD test, pill/test/color/022.png"
+  },
+  {
+   "id": "pill_test_scratch_020",
+   "source": "MVTec AD test, pill/test/scratch/020.png"
+  },
+  {
+   "id": "screw_test_good_018",
+   "source": "MVTec AD test, screw/test/good/018.png"
+  },
+  {
+   "id": "screw_test_good_029",
+   "source": "MVTec AD test, screw/test/good/029.png"
+  },
+  {
+   "id": "screw_test_good_009",
+   "source": "MVTec AD test, screw/test/good/009.png"
+  },
+  {
+   "id": "screw_test_thread_top_016",
+   "source": "MVTec AD test, screw/test/thread_top/016.png"
+  },
+  {
+   "id": "screw_test_thread_side_009",
+   "source": "MVTec AD test, screw/test/thread_side/009.png"
+  },
+  {
+   "id": "screw_test_thread_side_017",
+   "source": "MVTec AD test, screw/test/thread_side/017.png"
+  },
+  {
+   "id": "transistor_test_good_045",
+   "source": "MVTec AD test, transistor/test/good/045.png"
+  },
+  {
+   "id": "transistor_test_good_036",
+   "source": "MVTec AD test, transistor/test/good/036.png"
+  },
+  {
+   "id": "transistor_test_good_019",
+   "source": "MVTec AD test, transistor/test/good/019.png"
+  },
+  {
+   "id": "transistor_test_bent_lead_001",
+   "source": "MVTec AD test, transistor/test/bent_lead/001.png"
+  },
+  {
+   "id": "transistor_test_damaged_case_003",
+   "source": "MVTec AD test, transistor/test/damaged_case/003.png"
+  },
+  {
+   "id": "transistor_test_damaged_case_009",
+   "source": "MVTec AD test, transistor/test/damaged_case/009.png"
+  }
+ ],
+ "question_definitions": [
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this bottle defective (any damage, contamination or fault)?"
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this bottle defective (any damage, contamination or fault)?"
+   },
+   "defect": {
+    "type": "choice",
+    "instructions": "What kind of defect does this bottle have?",
+    "criteria": {
+     "broken large": null,
+     "broken small": null,
+     "contamination": null
+    }
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this cable defective (any damage, contamination or fault)?"
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this cable defective (any damage, contamination or fault)?"
+   },
+   "defect": {
+    "type": "choice",
+    "instructions": "What kind of defect does this cable have?",
+    "criteria": {
+     "bent wire": null,
+     "cable swap": null,
+     "combined": null,
+     "cut inner insulation": null,
+     "cut outer insulation": null,
+     "missing cable": null,
+     "missing wire": null,
+     "poke insulation": null
+    }
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this capsule defective (any damage, contamination or fault)?"
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this capsule defective (any damage, contamination or fault)?"
+   },
+   "defect": {
+    "type": "choice",
+    "instructions": "What kind of defect does this capsule have?",
+    "criteria": {
+     "crack": null,
+     "faulty imprint": null,
+     "poke": null,
+     "scratch": null,
+     "squeeze": null
+    }
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this hazelnut defective (any damage, contamination or fault)?"
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this hazelnut defective (any damage, contamination or fault)?"
+   },
+   "defect": {
+    "type": "choice",
+    "instructions": "What kind of defect does this hazelnut have?",
+    "criteria": {
+     "crack": null,
+     "cut": null,
+     "hole": null,
+     "print": null
+    }
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this metal nut defective (any damage, contamination or fault)?"
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this metal nut defective (any damage, contamination or fault)?"
+   },
+   "defect": {
+    "type": "choice",
+    "instructions": "What kind of defect does this metal nut have?",
+    "criteria": {
+     "bent": null,
+     "color": null,
+     "flip": null,
+     "scratch": null
+    }
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this pill defective (any damage, contamination or fault)?"
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this pill defective (any damage, contamination or fault)?"
+   },
+   "defect": {
+    "type": "choice",
+    "instructions": "What kind of defect does this pill have?",
+    "criteria": {
+     "color": null,
+     "combined": null,
+     "contamination": null,
+     "crack": null,
+     "faulty imprint": null,
+     "pill type": null,
+     "scratch": null
+    }
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this screw defective (any damage, contamination or fault)?"
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this screw defective (any damage, contamination or fault)?"
+   },
+   "defect": {
+    "type": "choice",
+    "instructions": "What kind of defect does this screw have?",
+    "criteria": {
+     "manipulated front": null,
+     "scratch head": null,
+     "scratch neck": null,
+     "thread side": null,
+     "thread top": null
+    }
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this transistor defective (any damage, contamination or fault)?"
+   }
+  },
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Is this transistor defective (any damage, contamination or fault)?"
+   },
+   "defect": {
+    "type": "choice",
+    "instructions": "What kind of defect does this transistor have?",
+    "criteria": {
+     "bent lead": null,
+     "cut lead": null,
+     "damaged case": null,
+     "misplaced": null
+    }
+   }
+  }
+ ],
+ "labels": "not included: the labels come from the dataset itself; build_sets.py writes them into data/<set>/manifest.json when you fetch it"
+}

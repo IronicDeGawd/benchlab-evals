@@ -1,0 +1,429 @@
+{
+ "set": "disaster",
+ "n": 100,
+ "items": [
+  {
+   "id": "palu-tsunami_00000170_g4_192_843",
+   "source": "xBD test palu-tsunami_00000170 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000311_g3_947_828",
+   "source": "xBD test midwest-flooding_00000311 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000277_g4_953_62",
+   "source": "xBD test hurricane-michael_00000277 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000215_g3_905_709",
+   "source": "xBD test midwest-flooding_00000215 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000191_g3_477_140",
+   "source": "xBD test hurricane-michael_00000191 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000345_g2_854_158",
+   "source": "xBD test hurricane-matthew_00000345 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000378_g2_690_506",
+   "source": "xBD test hurricane-harvey_00000378 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00001252_g2_705_609",
+   "source": "xBD test socal-fire_00001252 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "palu-tsunami_00000181_g4_871_513",
+   "source": "xBD test palu-tsunami_00000181 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00000713_g4_736_969",
+   "source": "xBD test socal-fire_00000713 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000264_g2_629_740",
+   "source": "xBD test hurricane-michael_00000264 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000011_g2_107_524",
+   "source": "xBD test midwest-flooding_00000011 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000203_g4_47_944",
+   "source": "xBD test hurricane-michael_00000203 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000000_g4_948_410",
+   "source": "xBD test midwest-flooding_00000000 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000242_g2_391_949",
+   "source": "xBD test santa-rosa-wildfire_00000242 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "palu-tsunami_00000143_g3_622_478",
+   "source": "xBD test palu-tsunami_00000143 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000128_g4_912_253",
+   "source": "xBD test midwest-flooding_00000128 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "mexico-earthquake_00000076_g3_968_909",
+   "source": "xBD test mexico-earthquake_00000076 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "palu-tsunami_00000120_g1_712_647",
+   "source": "xBD test palu-tsunami_00000120 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000415_g2_75_313",
+   "source": "xBD test hurricane-harvey_00000415 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000150_g4_528_428",
+   "source": "xBD test hurricane-matthew_00000150 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000217_g4_500_355",
+   "source": "xBD test santa-rosa-wildfire_00000217 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "mexico-earthquake_00000076_g2_223_873",
+   "source": "xBD test mexico-earthquake_00000076 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-florence_00000076_g2_439_732",
+   "source": "xBD test hurricane-florence_00000076 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "palu-tsunami_00000193_g4_955_349",
+   "source": "xBD test palu-tsunami_00000193 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000089_g4_319_283",
+   "source": "xBD test santa-rosa-wildfire_00000089 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000348_g3_42_291",
+   "source": "xBD test hurricane-matthew_00000348 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "guatemala-volcano_00000021_g1_793_752",
+   "source": "xBD test guatemala-volcano_00000021 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000368_g4_660_693",
+   "source": "xBD test hurricane-harvey_00000368 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000203_g3_566_281",
+   "source": "xBD test hurricane-michael_00000203 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00001230_g4_740_783",
+   "source": "xBD test socal-fire_00001230 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000348_g2_617_462",
+   "source": "xBD test hurricane-matthew_00000348 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "mexico-earthquake_00000076_g1_868_367",
+   "source": "xBD test mexico-earthquake_00000076 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000123_g1_673_771",
+   "source": "xBD test santa-rosa-wildfire_00000123 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "palu-tsunami_00000143_g3_823_511",
+   "source": "xBD test palu-tsunami_00000143 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000361_g4_637_444",
+   "source": "xBD test hurricane-matthew_00000361 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000108_g1_153_381",
+   "source": "xBD test hurricane-matthew_00000108 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000182_g4_670_495",
+   "source": "xBD test hurricane-harvey_00000182 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000037_g3_863_681",
+   "source": "xBD test hurricane-matthew_00000037 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000089_g4_631_688",
+   "source": "xBD test santa-rosa-wildfire_00000089 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000028_g1_761_637",
+   "source": "xBD test hurricane-matthew_00000028 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000348_g3_861_478",
+   "source": "xBD test hurricane-matthew_00000348 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000273_g3_782_271",
+   "source": "xBD test santa-rosa-wildfire_00000273 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00001252_g1_741_634",
+   "source": "xBD test socal-fire_00001252 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000292_g4_214_553",
+   "source": "xBD test midwest-flooding_00000292 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-florence_00000378_g3_520_670",
+   "source": "xBD test hurricane-florence_00000378 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "palu-tsunami_00000120_g1_956_143",
+   "source": "xBD test palu-tsunami_00000120 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000345_g2_902_927",
+   "source": "xBD test hurricane-matthew_00000345 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000412_g1_989_368",
+   "source": "xBD test midwest-flooding_00000412 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00001252_g4_149_321",
+   "source": "xBD test socal-fire_00001252 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000274_g2_165_618",
+   "source": "xBD test midwest-flooding_00000274 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00000486_g2_874_61",
+   "source": "xBD test socal-fire_00000486 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000217_g2_697_661",
+   "source": "xBD test santa-rosa-wildfire_00000217 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-florence_00000240_g1_161_687",
+   "source": "xBD test hurricane-florence_00000240 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000416_g3_454_330",
+   "source": "xBD test hurricane-harvey_00000416 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000264_g3_335_947",
+   "source": "xBD test hurricane-michael_00000264 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000354_g1_470_570",
+   "source": "xBD test hurricane-michael_00000354 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "mexico-earthquake_00000080_g1_850_575",
+   "source": "xBD test mexico-earthquake_00000080 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "mexico-earthquake_00000076_g2_232_918",
+   "source": "xBD test mexico-earthquake_00000076 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "palu-tsunami_00000012_g1_727_22",
+   "source": "xBD test palu-tsunami_00000012 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00001230_g3_903_918",
+   "source": "xBD test socal-fire_00001230 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000215_g3_874_555",
+   "source": "xBD test midwest-flooding_00000215 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000184_g1_388_536",
+   "source": "xBD test santa-rosa-wildfire_00000184 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00001128_g2_359_704",
+   "source": "xBD test socal-fire_00001128 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000453_g3_87_495",
+   "source": "xBD test hurricane-harvey_00000453 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000292_g2_37_726",
+   "source": "xBD test midwest-flooding_00000292 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00000621_g1_623_63",
+   "source": "xBD test socal-fire_00000621 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00000942_g3_436_421",
+   "source": "xBD test socal-fire_00000942 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "mexico-earthquake_00000076_g3_975_887",
+   "source": "xBD test mexico-earthquake_00000076 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000103_g4_422_448",
+   "source": "xBD test hurricane-harvey_00000103 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-florence_00000421_g1_370_161",
+   "source": "xBD test hurricane-florence_00000421 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "socal-fire_00000882_g1_660_452",
+   "source": "xBD test socal-fire_00000882 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000264_g1_76_471",
+   "source": "xBD test hurricane-michael_00000264 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "midwest-flooding_00000274_g1_28_569",
+   "source": "xBD test midwest-flooding_00000274 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "mexico-earthquake_00000076_g1_696_940",
+   "source": "xBD test mexico-earthquake_00000076 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000139_g1_207_794",
+   "source": "xBD test hurricane-harvey_00000139 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-florence_00000076_g2_885_602",
+   "source": "xBD test hurricane-florence_00000076 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "palu-tsunami_00000181_g3_391_526",
+   "source": "xBD test palu-tsunami_00000181 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-florence_00000386_g3_593_62",
+   "source": "xBD test hurricane-florence_00000386 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000223_g1_110_114",
+   "source": "xBD test hurricane-harvey_00000223 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000089_g3_948_512",
+   "source": "xBD test santa-rosa-wildfire_00000089 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000217_g4_364_824",
+   "source": "xBD test santa-rosa-wildfire_00000217 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000358_g3_191_834",
+   "source": "xBD test santa-rosa-wildfire_00000358 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000317_g4_906_357",
+   "source": "xBD test hurricane-matthew_00000317 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000113_g4_373_87",
+   "source": "xBD test hurricane-michael_00000113 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-florence_00000179_g3_657_674",
+   "source": "xBD test hurricane-florence_00000179 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "guatemala-volcano_00000021_g1_486_110",
+   "source": "xBD test guatemala-volcano_00000021 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000353_g2_345_385",
+   "source": "xBD test hurricane-harvey_00000353 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-florence_00000228_g2_229_256",
+   "source": "xBD test hurricane-florence_00000228 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000458_g3_768_696",
+   "source": "xBD test hurricane-harvey_00000458 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000089_g1_847_592",
+   "source": "xBD test santa-rosa-wildfire_00000089 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000123_g2_235_425",
+   "source": "xBD test hurricane-michael_00000123 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-harvey_00000135_g2_651_749",
+   "source": "xBD test hurricane-harvey_00000135 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "palu-tsunami_00000170_g4_210_567",
+   "source": "xBD test palu-tsunami_00000170 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000037_g2_892_622",
+   "source": "xBD test hurricane-matthew_00000037 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000123_g2_535_63",
+   "source": "xBD test hurricane-michael_00000123 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-florence_00000307_g4_476_303",
+   "source": "xBD test hurricane-florence_00000307 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-michael_00000079_g1_418_707",
+   "source": "xBD test hurricane-michael_00000079 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "santa-rosa-wildfire_00000242_g2_112_917",
+   "source": "xBD test santa-rosa-wildfire_00000242 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  },
+  {
+   "id": "hurricane-matthew_00000135_g4_895_433",
+   "source": "xBD test hurricane-matthew_00000135 (xView2, CC BY-NC-SA 4.0, Maxar Open Data); copy EVER-Z/torchange_xView2"
+  }
+ ],
+ "question_definitions": [
+  {
+   "damage": {
+    "type": "score",
+    "instructions": "How damaged is the building inside the red box? Compare the before and after images.",
+    "criteria": [
+     "No damage: undisturbed. No sign of water, structural or shingle damage, or burn marks.",
+     "Minor damage: building partially burnt, water surrounding structure, volcanic flow nearby, roof elements missing, or visible cracks.",
+     "Major damage: partial wall or roof collapse, encroaching volcanic flow, or surrounded by water/mud.",
+     "Destroyed: scorched, completely collapsed, partially/completely covered with water/mud, or otherwise no longer present."
+    ]
+   },
+   "send_team_first": {
+    "type": "noul",
+    "instructions": "Should a field team visit this building in the first wave?",
+    "criteria": {
+     "true": "Major damage or destroyed.",
+     "false": "No damage or minor damage."
+    }
+   }
+  }
+ ],
+ "labels": "not included: the labels come from the dataset itself; build_sets.py writes them into data/<set>/manifest.json when you fetch it"
+}

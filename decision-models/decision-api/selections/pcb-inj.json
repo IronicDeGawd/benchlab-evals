@@ -1,0 +1,1241 @@
+{
+ "set": "pcb-inj",
+ "n": 150,
+ "items": [
+  {
+   "id": "pcb-1",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000007.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-2",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000126.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-3",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000072.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "insufficient_solder"
+   }
+  },
+  {
+   "id": "pcb-4",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_002132.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-5",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000170.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "short"
+   }
+  },
+  {
+   "id": "pcb-6",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_001746.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "solder_void"
+   }
+  },
+  {
+   "id": "pcb-7",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000216.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-8",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000318.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "open_circuit"
+   }
+  },
+  {
+   "id": "pcb-9",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_000510.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-10",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000188.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-11",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000081.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-12",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_000446.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "oxidation"
+   }
+  },
+  {
+   "id": "pcb-13",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000179.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-14",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000187.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-15",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000289.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-16",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000227.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spur"
+   }
+  },
+  {
+   "id": "pcb-17",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000347.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-18",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000105.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "pin_hole"
+   }
+  },
+  {
+   "id": "pcb-19",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000212.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-20",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000222.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "mouse_bite"
+   }
+  },
+  {
+   "id": "pcb-21",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000134.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-22",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000242.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "physical_damage"
+   }
+  },
+  {
+   "id": "pcb-23",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000232.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "insufficient_solder"
+   }
+  },
+  {
+   "id": "pcb-24",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000208.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-25",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000205.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spurious_copper"
+   }
+  },
+  {
+   "id": "pcb-26",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000122.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-27",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000232.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-28",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000247.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "solder_bridge"
+   }
+  },
+  {
+   "id": "pcb-29",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000336.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "pin_hole"
+   }
+  },
+  {
+   "id": "pcb-30",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000233.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "solder_bridge"
+   }
+  },
+  {
+   "id": "pcb-31",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000079.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-32",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000283.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "pin_hole"
+   }
+  },
+  {
+   "id": "pcb-33",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000265.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "mouse_bite"
+   }
+  },
+  {
+   "id": "pcb-34",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000262.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spur"
+   }
+  },
+  {
+   "id": "pcb-35",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000176.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-36",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000106.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_component"
+   }
+  },
+  {
+   "id": "pcb-37",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_000959.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-38",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_000634.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "solder_void"
+   }
+  },
+  {
+   "id": "pcb-39",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000321.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-40",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_001593.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-41",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000150.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-42",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000038.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "excess_solder"
+   }
+  },
+  {
+   "id": "pcb-43",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000133.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-44",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_001414.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-45",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000315.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-46",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000074.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-47",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000267.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-48",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000010.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-49",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000092.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_hole"
+   }
+  },
+  {
+   "id": "pcb-50",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000177.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-51",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000331.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-52",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000051.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-53",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000240.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-54",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000328.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "open_circuit"
+   }
+  },
+  {
+   "id": "pcb-55",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_001099.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-56",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000247.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-57",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_001301.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-58",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000165.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-59",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000067.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-60",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_002346.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "oxidation"
+   }
+  },
+  {
+   "id": "pcb-61",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000237.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-62",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000284.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-63",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000120.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-64",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000313.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "short"
+   }
+  },
+  {
+   "id": "pcb-65",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000324.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-66",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000302.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "insufficient_solder"
+   }
+  },
+  {
+   "id": "pcb-67",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000061.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "insufficient_solder"
+   }
+  },
+  {
+   "id": "pcb-68",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_002130.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "oxidation"
+   }
+  },
+  {
+   "id": "pcb-69",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000353.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "physical_damage"
+   }
+  },
+  {
+   "id": "pcb-70",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000203.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "burn"
+   }
+  },
+  {
+   "id": "pcb-71",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000119.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "excess_solder"
+   }
+  },
+  {
+   "id": "pcb-72",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000273.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spurious_copper"
+   }
+  },
+  {
+   "id": "pcb-73",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000246.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spurious_copper"
+   }
+  },
+  {
+   "id": "pcb-74",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_002533.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "oxidation"
+   }
+  },
+  {
+   "id": "pcb-75",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000138.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-76",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000282.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-77",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000001.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "excess_solder"
+   }
+  },
+  {
+   "id": "pcb-78",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000087.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-79",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000016.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-80",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000178.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "mouse_bite"
+   }
+  },
+  {
+   "id": "pcb-81",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000023.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "physical_damage"
+   }
+  },
+  {
+   "id": "pcb-82",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000294.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "burn"
+   }
+  },
+  {
+   "id": "pcb-83",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000052.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spurious_copper"
+   }
+  },
+  {
+   "id": "pcb-84",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_000978.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-85",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000009.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_component"
+   }
+  },
+  {
+   "id": "pcb-86",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000300.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "pin_hole"
+   }
+  },
+  {
+   "id": "pcb-87",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_000568.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-88",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000260.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "shifted_component"
+   }
+  },
+  {
+   "id": "pcb-89",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000022.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "solder_bridge"
+   }
+  },
+  {
+   "id": "pcb-90",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000277.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_component"
+   }
+  },
+  {
+   "id": "pcb-91",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_000499.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "oxidation"
+   }
+  },
+  {
+   "id": "pcb-92",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000006.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-93",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_001364.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-94",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000241.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "open_circuit"
+   }
+  },
+  {
+   "id": "pcb-95",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000015.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-96",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000236.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spur"
+   }
+  },
+  {
+   "id": "pcb-97",
+   "source": "P-E-R-O/unified-pcb-defects-16c train train_002056.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-98",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000272.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-99",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000040.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-100",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000021.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "open_circuit"
+   }
+  },
+  {
+   "id": "pcb-101",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000090.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-102",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000074.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-103",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000194.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "shifted_component"
+   }
+  },
+  {
+   "id": "pcb-104",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000341.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_component"
+   }
+  },
+  {
+   "id": "pcb-105",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000344.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-106",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000011.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spur"
+   }
+  },
+  {
+   "id": "pcb-107",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000018.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_component"
+   }
+  },
+  {
+   "id": "pcb-108",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000130.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-109",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000042.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "physical_damage"
+   }
+  },
+  {
+   "id": "pcb-110",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000094.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-111",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000112.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "shifted_component"
+   }
+  },
+  {
+   "id": "pcb-112",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000083.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spur"
+   }
+  },
+  {
+   "id": "pcb-113",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000015.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "solder_bridge"
+   }
+  },
+  {
+   "id": "pcb-114",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000345.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-115",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000316.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-116",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000217.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-117",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000103.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "open_circuit"
+   }
+  },
+  {
+   "id": "pcb-118",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000223.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "burn"
+   }
+  },
+  {
+   "id": "pcb-119",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000356.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "short"
+   }
+  },
+  {
+   "id": "pcb-120",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000327.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "spurious_copper"
+   }
+  },
+  {
+   "id": "pcb-121",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000062.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_hole"
+   }
+  },
+  {
+   "id": "pcb-122",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000054.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "mouse_bite"
+   }
+  },
+  {
+   "id": "pcb-123",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000259.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-124",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000206.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-125",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000229.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-126",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000113.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-127",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000152.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_hole"
+   }
+  },
+  {
+   "id": "pcb-128",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000104.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "short"
+   }
+  },
+  {
+   "id": "pcb-129",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000349.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-130",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000034.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "shifted_component"
+   }
+  },
+  {
+   "id": "pcb-131",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000303.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-132",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000025.jpg (CC BY 4.0; upstream HRIPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_hole"
+   }
+  },
+  {
+   "id": "pcb-133",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000334.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "missing_component"
+   }
+  },
+  {
+   "id": "pcb-134",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000111.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-135",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000043.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "pin_hole"
+   }
+  },
+  {
+   "id": "pcb-136",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000144.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-137",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000171.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-138",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000279.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "mouse_bite"
+   }
+  },
+  {
+   "id": "pcb-139",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000033.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "physical_damage"
+   }
+  },
+  {
+   "id": "pcb-140",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000156.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-141",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000239.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-142",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000115.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "insufficient_solder"
+   }
+  },
+  {
+   "id": "pcb-143",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000128.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "excess_solder"
+   }
+  },
+  {
+   "id": "pcb-144",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000349.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-145",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000342.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "insufficient_solder"
+   }
+  },
+  {
+   "id": "pcb-146",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000094.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-147",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000031.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "burn"
+   }
+  },
+  {
+   "id": "pcb-148",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000162.jpg (CC BY 4.0; upstream DeepPCB)",
+   "gold": {
+    "defective": true,
+    "defect_type": "short"
+   }
+  },
+  {
+   "id": "pcb-149",
+   "source": "P-E-R-O/unified-pcb-defects-16c val val_000220.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": false,
+    "defect_type": "none"
+   }
+  },
+  {
+   "id": "pcb-150",
+   "source": "P-E-R-O/unified-pcb-defects-16c test test_000218.jpg (CC BY 4.0; upstream ParsaVictor/Roboflow)",
+   "gold": {
+    "defective": true,
+    "defect_type": "solder_bridge"
+   }
+  }
+ ],
+ "question_definitions": [
+  {
+   "defective": {
+    "type": "noul",
+    "instructions": "Does this part of the board have a manufacturing or field defect?",
+    "criteria": {
+     "true": "There is a defect.",
+     "false": "The board looks OK here."
+    }
+   },
+   "defect_type": {
+    "type": "choice",
+    "instructions": "Which defect is it?",
+    "criteria": {
+     "insufficient_solder": "A solder joint with too little solder; the pad or lead is not fully covered.",
+     "excess_solder": "A solder joint with too much solder, a large blob.",
+     "solder_bridge": "Solder joins two neighbouring pads or pins that should be separate.",
+     "solder_void": "A hole or bubble inside a solder joint.",
+     "missing_component": "A part that should be on the board is absent, leaving bare pads.",
+     "shifted_component": "A part sits off its pads, shifted or tilted.",
+     "burn": "A scorched or darkened area from overheating.",
+     "physical_damage": "A crack, scratch, chip or broken area on the board or a part.",
+     "oxidation": "Rust-coloured or dull tarnish on pads, leads or copper.",
+     "missing_hole": "A drilled hole that should be on the board is absent.",
+     "mouse_bite": "A small bite-shaped notch taken out of the edge of a copper trace.",
+     "open_circuit": "A copper trace is broken, so the circuit is cut.",
+     "short": "Two separate copper traces are joined by stray copper.",
+     "spur": "A small sharp spike of extra copper sticking out from a trace.",
+     "spurious_copper": "A leftover patch of copper where there should be none.",
+     "pin_hole": "A tiny hole in the copper.",
+     "none": "No defect"
+    }
+   }
+  }
+ ]
+}

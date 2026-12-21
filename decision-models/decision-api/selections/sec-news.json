@@ -1,0 +1,953 @@
+{
+ "set": "sec-news",
+ "n": 133,
+ "items": [
+  {
+   "id": "sec-0001493152-26-051394",
+   "source": "SEC EDGAR 8-K 0001493152-26-051394, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/714256/000149315226051394/0001493152-26-051394-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001683168-26-008943",
+   "source": "SEC EDGAR 8-K 0001683168-26-008943, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/894556/000168316826008943/0001683168-26-008943-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-127490",
+   "source": "SEC EDGAR 8-K 0001104659-26-127490, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1509261/000110465926127490/0001104659-26-127490-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001140361-26-046095",
+   "source": "SEC EDGAR 8-K 0001140361-26-046095, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/9326/000114036126046095/0001140361-26-046095-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001839341-26-000033",
+   "source": "SEC EDGAR 8-K 0001839341-26-000033, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/0001839341-26-000033-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-076247",
+   "source": "SEC EDGAR 8-K 0001628280-26-076247, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1133421/000162828026076247/0001628280-26-076247-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-461954",
+   "source": "SEC EDGAR 8-K 0001193125-26-461954, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2100161/000119312526461954/0001193125-26-461954-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001504776-26-000022",
+   "source": "SEC EDGAR 8-K 0001504776-26-000022, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1504776/000150477626000022/0001504776-26-000022-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001037976-26-000193",
+   "source": "SEC EDGAR 8-K 0001037976-26-000193, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1037976/000103797626000193/0001037976-26-000193-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-452737",
+   "source": "SEC EDGAR 8-K 0001193125-26-452737, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1671584/000119312526452737/0001193125-26-452737-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001140361-26-045518",
+   "source": "SEC EDGAR 8-K 0001140361-26-045518, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1436126/000114036126045518/0001140361-26-045518-index.htm",
+   "gold": {
+    "event": "shareholder_vote"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-049815",
+   "source": "SEC EDGAR 8-K 0001493152-26-049815, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1473334/000149315226049815/0001493152-26-049815-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-471012",
+   "source": "SEC EDGAR 8-K 0001193125-26-471012, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1137774/000119312526471012/0001193125-26-471012-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-480961",
+   "source": "SEC EDGAR 8-K 0001193125-26-480961, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/798941/000119312526480961/0001193125-26-480961-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-120989",
+   "source": "SEC EDGAR 8-K 0001104659-26-120989, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2090452/000110465926120989/0001104659-26-120989-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0000814453-26-000043",
+   "source": "SEC EDGAR 8-K 0000814453-26-000043, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/814453/000081445326000043/0000814453-26-000043-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-451967",
+   "source": "SEC EDGAR 8-K 0001193125-26-451967, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1537054/000119312526451967/0001193125-26-451967-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-051937",
+   "source": "SEC EDGAR 8-K 0001493152-26-051937, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1498148/000149315226051937/0001493152-26-051937-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-050285",
+   "source": "SEC EDGAR 8-K 0001493152-26-050285, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1826011/000149315226050285/0001493152-26-050285-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-465677",
+   "source": "SEC EDGAR 8-K 0001193125-26-465677, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1570827/000119312526465677/0001193125-26-465677-index.htm",
+   "gold": {
+    "event": "shareholder_vote"
+   }
+  },
+  {
+   "id": "sec-0001171843-26-007456",
+   "source": "SEC EDGAR 8-K 0001171843-26-007456, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1840416/000117184326007456/0001171843-26-007456-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001878848-26-000065",
+   "source": "SEC EDGAR 8-K 0001878848-26-000065, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/0001878848-26-000065-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001213900-26-118494",
+   "source": "SEC EDGAR 8-K 0001213900-26-118494, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1624512/000121390026118494/0001213900-26-118494-index.htm",
+   "gold": {
+    "event": "shareholder_vote"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-131666",
+   "source": "SEC EDGAR 8-K 0001104659-26-131666, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1574085/000110465926131666/0001104659-26-131666-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-125416",
+   "source": "SEC EDGAR 8-K 0001104659-26-125416, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2057463/000110465926125416/0001104659-26-125416-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-132604",
+   "source": "SEC EDGAR 8-K 0001104659-26-132604, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1318484/000110465926132604/0001104659-26-132604-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001288847-26-000141",
+   "source": "SEC EDGAR 8-K 0001288847-26-000141, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1288847/000128884726000141/0001288847-26-000141-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-125255",
+   "source": "SEC EDGAR 8-K 0001104659-26-125255, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1011509/000110465926125255/0001104659-26-125255-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001213900-26-119681",
+   "source": "SEC EDGAR 8-K 0001213900-26-119681, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/25743/000121390026119681/0001213900-26-119681-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-075607",
+   "source": "SEC EDGAR 8-K 0001628280-26-075607, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1822359/000162828026075607/0001628280-26-075607-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-455339",
+   "source": "SEC EDGAR 8-K 0001193125-26-455339, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1698530/000119312526455339/0001193125-26-455339-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-453526",
+   "source": "SEC EDGAR 8-K 0001193125-26-453526, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2141616/000119312526453526/0001193125-26-453526-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001277902-26-000107",
+   "source": "SEC EDGAR 8-K 0001277902-26-000107, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1277902/000127790226000107/0001277902-26-000107-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001656472-26-000074",
+   "source": "SEC EDGAR 8-K 0001656472-26-000074, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1656472/000165647226000074/0001656472-26-000074-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-455387",
+   "source": "SEC EDGAR 8-K 0001193125-26-455387, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1377630/000119312526455387/0001193125-26-455387-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-073593",
+   "source": "SEC EDGAR 8-K 0001628280-26-073593, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1857816/000162828026073593/0001628280-26-073593-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-450036",
+   "source": "SEC EDGAR 8-K 0001193125-26-450036, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1376139/000119312526450036/0001193125-26-450036-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001140361-26-045364",
+   "source": "SEC EDGAR 8-K 0001140361-26-045364, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/0001140361-26-045364-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001437749-26-038312",
+   "source": "SEC EDGAR 8-K 0001437749-26-038312, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/861842/000143774926038312/0001437749-26-038312-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-053650",
+   "source": "SEC EDGAR 8-K 0001493152-26-053650, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1818274/000149315226053650/0001493152-26-053650-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001437749-26-035720",
+   "source": "SEC EDGAR 8-K 0001437749-26-035720, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/887151/000143774926035720/0001437749-26-035720-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-454440",
+   "source": "SEC EDGAR 8-K 0001193125-26-454440, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/22444/000119312526454440/0001193125-26-454440-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001140361-26-041898",
+   "source": "SEC EDGAR 8-K 0001140361-26-041898, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1530804/000114036126041898/0001140361-26-041898-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-444410",
+   "source": "SEC EDGAR 8-K 0001193125-26-444410, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1829802/000119312526444410/0001193125-26-444410-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001437749-26-036159",
+   "source": "SEC EDGAR 8-K 0001437749-26-036159, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1466085/000143774926036159/0001437749-26-036159-index.htm",
+   "gold": {
+    "event": "shareholder_vote"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-121713",
+   "source": "SEC EDGAR 8-K 0001104659-26-121713, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1070081/000110465926121713/0001104659-26-121713-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-471002",
+   "source": "SEC EDGAR 8-K 0001193125-26-471002, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1832038/000119312526471002/0001193125-26-471002-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-054661",
+   "source": "SEC EDGAR 8-K 0001493152-26-054661, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2042694/000149315226054661/0001493152-26-054661-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0000876437-26-000032",
+   "source": "SEC EDGAR 8-K 0000876437-26-000032, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/876437/000087643726000032/0000876437-26-000032-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001330399-26-000167",
+   "source": "SEC EDGAR 8-K 0001330399-26-000167, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1330399/000133039926000167/0001330399-26-000167-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001683168-26-008412",
+   "source": "SEC EDGAR 8-K 0001683168-26-008412, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1829794/000168316826008412/0001683168-26-008412-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-449775",
+   "source": "SEC EDGAR 8-K 0001193125-26-449775, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/0001193125-26-449775-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-132613",
+   "source": "SEC EDGAR 8-K 0001104659-26-132613, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/0001104659-26-132613-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001140361-26-044210",
+   "source": "SEC EDGAR 8-K 0001140361-26-044210, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1130713/000114036126044210/0001140361-26-044210-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001772921-26-000054",
+   "source": "SEC EDGAR 8-K 0001772921-26-000054, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1772921/000177292126000054/0001772921-26-000054-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-125218",
+   "source": "SEC EDGAR 8-K 0001104659-26-125218, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1389050/000110465926125218/0001104659-26-125218-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-074365",
+   "source": "SEC EDGAR 8-K 0001628280-26-074365, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1680378/000162828026074365/0001628280-26-074365-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-475638",
+   "source": "SEC EDGAR 8-K 0001193125-26-475638, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1145197/000119312526475638/0001193125-26-475638-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0000076605-26-000116",
+   "source": "SEC EDGAR 8-K 0000076605-26-000116, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/76605/000007660526000116/0000076605-26-000116-index.htm",
+   "gold": {
+    "event": "shareholder_vote"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-124836",
+   "source": "SEC EDGAR 8-K 0001104659-26-124836, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1372299/000110465926124836/0001104659-26-124836-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-444106",
+   "source": "SEC EDGAR 8-K 0001193125-26-444106, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1333274/000119312526444106/0001193125-26-444106-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-071284",
+   "source": "SEC EDGAR 8-K 0001628280-26-071284, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1559865/000162828026071284/0001628280-26-071284-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001437749-26-035408",
+   "source": "SEC EDGAR 8-K 0001437749-26-035408, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/925741/000143774926035408/0001437749-26-035408-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001654954-26-010172",
+   "source": "SEC EDGAR 8-K 0001654954-26-010172, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1329842/000165495426010172/0001654954-26-010172-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001999371-26-025375",
+   "source": "SEC EDGAR 8-K 0001999371-26-025375, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1294808/000199937126025375/0001999371-26-025375-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-132610",
+   "source": "SEC EDGAR 8-K 0001104659-26-132610, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/0001104659-26-132610-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0000012208-26-000057",
+   "source": "SEC EDGAR 8-K 0000012208-26-000057, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/12208/000001220826000057/0000012208-26-000057-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001819142-26-000066",
+   "source": "SEC EDGAR 8-K 0001819142-26-000066, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1819142/000181914226000066/0001819142-26-000066-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0000883237-26-000064",
+   "source": "SEC EDGAR 8-K 0000883237-26-000064, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/883237/000088323726000064/0000883237-26-000064-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001437749-26-036660",
+   "source": "SEC EDGAR 8-K 0001437749-26-036660, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1653909/000143774926036660/0001437749-26-036660-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001617553-26-000049",
+   "source": "SEC EDGAR 8-K 0001617553-26-000049, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1617553/000161755326000049/0001617553-26-000049-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-053909",
+   "source": "SEC EDGAR 8-K 0001493152-26-053909, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1775734/000149315226053909/0001493152-26-053909-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-455436",
+   "source": "SEC EDGAR 8-K 0001193125-26-455436, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1785279/000119312526455436/0001193125-26-455436-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-445378",
+   "source": "SEC EDGAR 8-K 0001193125-26-445378, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1472787/000119312526445378/0001193125-26-445378-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-050094",
+   "source": "SEC EDGAR 8-K 0001493152-26-050094, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1962011/000149315226050094/0001493152-26-050094-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001171843-26-007630",
+   "source": "SEC EDGAR 8-K 0001171843-26-007630, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/906465/000117184326007630/0001171843-26-007630-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001657853-26-000085",
+   "source": "SEC EDGAR 8-K 0001657853-26-000085, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1657853/000165785326000085/0001657853-26-000085-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001818794-26-000013",
+   "source": "SEC EDGAR 8-K 0001818794-26-000013, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1818794/000181879426000013/0001818794-26-000013-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-120907",
+   "source": "SEC EDGAR 8-K 0001104659-26-120907, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1786117/000110465926120907/0001104659-26-120907-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-070530",
+   "source": "SEC EDGAR 8-K 0001628280-26-070530, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1866757/000162828026070530/0001628280-26-070530-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-071306",
+   "source": "SEC EDGAR 8-K 0001628280-26-071306, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/0001628280-26-071306-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-130785",
+   "source": "SEC EDGAR 8-K 0001104659-26-130785, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/0001104659-26-130785-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0000017843-26-000052",
+   "source": "SEC EDGAR 8-K 0000017843-26-000052, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/17843/000001784326000052/0000017843-26-000052-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001140361-26-045007",
+   "source": "SEC EDGAR 8-K 0001140361-26-045007, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/943452/000114036126045007/0001140361-26-045007-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0000879635-26-000062",
+   "source": "SEC EDGAR 8-K 0000879635-26-000062, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/879635/000087963526000062/0000879635-26-000062-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-458542",
+   "source": "SEC EDGAR 8-K 0001193125-26-458542, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/796534/000119312526458542/0001193125-26-458542-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-130442",
+   "source": "SEC EDGAR 8-K 0001104659-26-130442, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1175151/000110465926130442/0001104659-26-130442-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-074649",
+   "source": "SEC EDGAR 8-K 0001628280-26-074649, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/43920/000162828026074649/0001628280-26-074649-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001437749-26-038456",
+   "source": "SEC EDGAR 8-K 0001437749-26-038456, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/903419/000143774926038456/0001437749-26-038456-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001689548-26-000091",
+   "source": "SEC EDGAR 8-K 0001689548-26-000091, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/0001689548-26-000091-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001213900-26-124196",
+   "source": "SEC EDGAR 8-K 0001213900-26-124196, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2088805/000121390026124196/0001213900-26-124196-index.htm",
+   "gold": {
+    "event": "shareholder_vote"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-131293",
+   "source": "SEC EDGAR 8-K 0001104659-26-131293, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/97216/000110465926131293/0001104659-26-131293-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-127228",
+   "source": "SEC EDGAR 8-K 0001104659-26-127228, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1951667/000110465926127228/0001104659-26-127228-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001213900-26-121969",
+   "source": "SEC EDGAR 8-K 0001213900-26-121969, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2083125/000121390026121969/0001213900-26-121969-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-052871",
+   "source": "SEC EDGAR 8-K 0001493152-26-052871, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1022899/000149315226052871/0001493152-26-052871-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001210708-26-000096",
+   "source": "SEC EDGAR 8-K 0001210708-26-000096, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1210708/000121070826000096/0001210708-26-000096-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001140361-26-044356",
+   "source": "SEC EDGAR 8-K 0001140361-26-044356, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1792044/000114036126044356/0001140361-26-044356-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-444411",
+   "source": "SEC EDGAR 8-K 0001193125-26-444411, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/3570/000119312526444411/0001193125-26-444411-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-450022",
+   "source": "SEC EDGAR 8-K 0001193125-26-450022, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/910612/000119312526450022/0001193125-26-450022-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-449772",
+   "source": "SEC EDGAR 8-K 0001193125-26-449772, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2092897/000119312526449772/0001193125-26-449772-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-050250",
+   "source": "SEC EDGAR 8-K 0001493152-26-050250, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2033264/000149315226050250/0001493152-26-050250-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001129928-26-000080",
+   "source": "SEC EDGAR 8-K 0001129928-26-000080, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1129928/000112992826000080/0001129928-26-000080-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001760965-26-000082",
+   "source": "SEC EDGAR 8-K 0001760965-26-000082, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1760965/000176096526000082/0001760965-26-000082-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-454539",
+   "source": "SEC EDGAR 8-K 0001193125-26-454539, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1572334/000119312526454539/0001193125-26-454539-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-122768",
+   "source": "SEC EDGAR 8-K 0001104659-26-122768, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1173420/000110465926122768/0001104659-26-122768-index.htm",
+   "gold": {
+    "event": "shareholder_vote"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-074196",
+   "source": "SEC EDGAR 8-K 0001628280-26-074196, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/52988/000162828026074196/0001628280-26-074196-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001437749-26-036229",
+   "source": "SEC EDGAR 8-K 0001437749-26-036229, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/914122/000143774926036229/0001437749-26-036229-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001437749-26-036407",
+   "source": "SEC EDGAR 8-K 0001437749-26-036407, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/87050/000143774926036407/0001437749-26-036407-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-446367",
+   "source": "SEC EDGAR 8-K 0001193125-26-446367, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1128928/000119312526446367/0001193125-26-446367-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-074897",
+   "source": "SEC EDGAR 8-K 0001628280-26-074897, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1767837/000162828026074897/0001628280-26-074897-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-051437",
+   "source": "SEC EDGAR 8-K 0001493152-26-051437, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1946573/000149315226051437/0001493152-26-051437-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001539838-26-000180",
+   "source": "SEC EDGAR 8-K 0001539838-26-000180, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1539838/000153983826000180/0001539838-26-000180-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0000879407-26-000063",
+   "source": "SEC EDGAR 8-K 0000879407-26-000063, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/879407/000087940726000063/0000879407-26-000063-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-054051",
+   "source": "SEC EDGAR 8-K 0001493152-26-054051, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/65770/000149315226054051/0001493152-26-054051-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-123880",
+   "source": "SEC EDGAR 8-K 0001104659-26-123880, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1979330/000110465926123880/0001104659-26-123880-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001437749-26-034257",
+   "source": "SEC EDGAR 8-K 0001437749-26-034257, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1172358/000143774926034257/0001437749-26-034257-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001529628-26-000107",
+   "source": "SEC EDGAR 8-K 0001529628-26-000107, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1529628/000152962826000107/0001529628-26-000107-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-468605",
+   "source": "SEC EDGAR 8-K 0001193125-26-468605, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/0001193125-26-468605-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-481015",
+   "source": "SEC EDGAR 8-K 0001193125-26-481015, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1674862/000119312526481015/0001193125-26-481015-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001325814-26-000179",
+   "source": "SEC EDGAR 8-K 0001325814-26-000179, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1325814/000132581426000179/0001325814-26-000179-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001493152-26-051593",
+   "source": "SEC EDGAR 8-K 0001493152-26-051593, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1932213/000149315226051593/0001493152-26-051593-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-451933",
+   "source": "SEC EDGAR 8-K 0001193125-26-451933, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1585608/000119312526451933/0001193125-26-451933-index.htm",
+   "gold": {
+    "event": "shareholder_vote"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-462029",
+   "source": "SEC EDGAR 8-K 0001193125-26-462029, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1678660/000119312526462029/0001193125-26-462029-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001193125-26-445514",
+   "source": "SEC EDGAR 8-K 0001193125-26-445514, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1576280/000119312526445514/0001193125-26-445514-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001104659-26-131347",
+   "source": "SEC EDGAR 8-K 0001104659-26-131347, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1898718/000110465926131347/0001104659-26-131347-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001413447-26-000062",
+   "source": "SEC EDGAR 8-K 0001413447-26-000062, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1413447/000141344726000062/0001413447-26-000062-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001319161-26-000040",
+   "source": "SEC EDGAR 8-K 0001319161-26-000040, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1319161/000131916126000040/0001319161-26-000040-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0001539638-26-000040",
+   "source": "SEC EDGAR 8-K 0001539638-26-000040, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1539638/000153963826000040/0001539638-26-000040-index.htm",
+   "gold": {
+    "event": "other"
+   }
+  },
+  {
+   "id": "sec-0001213900-26-117643",
+   "source": "SEC EDGAR 8-K 0001213900-26-117643, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/2097288/000121390026117643/0001213900-26-117643-index.htm",
+   "gold": {
+    "event": "deal"
+   }
+  },
+  {
+   "id": "sec-0001477932-26-007301",
+   "source": "SEC EDGAR 8-K 0001477932-26-007301, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1429393/000147793226007301/0001477932-26-007301-index.htm",
+   "gold": {
+    "event": "financing"
+   }
+  },
+  {
+   "id": "sec-0001517375-26-000075",
+   "source": "SEC EDGAR 8-K 0001517375-26-000075, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1517375/000151737526000075/0001517375-26-000075-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  },
+  {
+   "id": "sec-0001628280-26-070165",
+   "source": "SEC EDGAR 8-K 0001628280-26-070165, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/1276520/000162828026070165/0001628280-26-070165-index.htm",
+   "gold": {
+    "event": "earnings"
+   }
+  },
+  {
+   "id": "sec-0000085535-26-000055",
+   "source": "SEC EDGAR 8-K 0000085535-26-000055, exhibit 99.1 (US public record), https://www.sec.gov/Archives/edgar/data/85535/000008553526000055/0000085535-26-000055-index.htm",
+   "gold": {
+    "event": "leadership"
+   }
+  }
+ ],
+ "question_definitions": [
+  {
+   "event": {
+    "type": "choice",
+    "instructions": "What does this press release announce? Route it to the right desk.",
+    "criteria": {
+     "earnings": "Quarterly or annual financial results",
+     "leadership": "A director or executive joining, leaving or changing role",
+     "deal": "An acquisition, merger, sale of a business or a major partnership agreement",
+     "financing": "Raising money: a loan, notes, credit facility or share sale (not dividends or buybacks)",
+     "shareholder_vote": "Results of a shareholder meeting vote",
+     "other": "Something else: dividends, share buybacks, product, clinical, legal or operational news"
+    }
+   }
+  }
+ ]
+}

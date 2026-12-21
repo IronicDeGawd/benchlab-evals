@@ -1,0 +1,5 @@
+# number: X1
+# customer: C
+# region: ZZ
+sku,description,qty,unit_price
+A,Thing,1,2.00

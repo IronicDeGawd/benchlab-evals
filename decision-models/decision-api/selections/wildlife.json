@@ -1,0 +1,834 @@
+{
+ "set": "wildlife",
+ "n": 100,
+ "items": [
+  {
+   "id": "SER_S10_J07_2_332",
+   "source": "Snapshot Serengeti burst SER_S10#J07#2#332 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S8_H12_1_1272",
+   "source": "Snapshot Serengeti burst SER_S8#H12#1#1272 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S5_G02_2_437",
+   "source": "Snapshot Serengeti burst SER_S5#G02#2#437 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "giraffe"
+   }
+  },
+  {
+   "id": "SER_S5_C05_3_114",
+   "source": "Snapshot Serengeti burst SER_S5#C05#3#114 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S11_F03_1_763",
+   "source": "Snapshot Serengeti burst SER_S11#F03#1#763 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S4_U09_2_165",
+   "source": "Snapshot Serengeti burst SER_S4#U09#2#165 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "zebra"
+   }
+  },
+  {
+   "id": "SER_S5_N09_3_73",
+   "source": "Snapshot Serengeti burst SER_S5#N09#3#73 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "wildebeest"
+   }
+  },
+  {
+   "id": "SER_S2_J05_3_123",
+   "source": "Snapshot Serengeti burst SER_S2#J05#3#123 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "topi"
+   }
+  },
+  {
+   "id": "SER_S1_J07_1_163",
+   "source": "Snapshot Serengeti burst SER_S1#J07#1#163 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "grants_gazelle"
+   }
+  },
+  {
+   "id": "SER_S6_F04_1_955",
+   "source": "Snapshot Serengeti burst SER_S6#F04#1#955 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S5_M09_1_232",
+   "source": "Snapshot Serengeti burst SER_S5#M09#1#232 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "lion"
+   }
+  },
+  {
+   "id": "SER_S7_I05_2_240",
+   "source": "Snapshot Serengeti burst SER_S7#I05#2#240 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S6_F05_1_1888",
+   "source": "Snapshot Serengeti burst SER_S6#F05#1#1888 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S6_L01_1_76",
+   "source": "Snapshot Serengeti burst SER_S6#L01#1#76 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "elephant"
+   }
+  },
+  {
+   "id": "SER_S6_B13_1_6",
+   "source": "Snapshot Serengeti burst SER_S6#B13#1#6 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "impala"
+   }
+  },
+  {
+   "id": "SER_S9_D10_2_326",
+   "source": "Snapshot Serengeti burst SER_S9#D10#2#326 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S10_M13_1_158",
+   "source": "Snapshot Serengeti burst SER_S10#M13#1#158 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S4_M09_2_1564",
+   "source": "Snapshot Serengeti burst SER_S4#M09#2#1564 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "lion"
+   }
+  },
+  {
+   "id": "SER_S5_H05_2_508",
+   "source": "Snapshot Serengeti burst SER_S5#H05#2#508 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "thomsons_gazelle"
+   }
+  },
+  {
+   "id": "SER_S7_O09_3_1592",
+   "source": "Snapshot Serengeti burst SER_S7#O09#3#1592 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S1_R12_2_431",
+   "source": "Snapshot Serengeti burst SER_S1#R12#2#431 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "thomsons_gazelle"
+   }
+  },
+  {
+   "id": "SER_S8_S10_2_1084",
+   "source": "Snapshot Serengeti burst SER_S8#S10#2#1084 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S5_J01_3_146",
+   "source": "Snapshot Serengeti burst SER_S5#J01#3#146 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "warthog"
+   }
+  },
+  {
+   "id": "SER_S4_N03_2_13",
+   "source": "Snapshot Serengeti burst SER_S4#N03#2#13 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "zebra"
+   }
+  },
+  {
+   "id": "SER_S11_M11_1_2118",
+   "source": "Snapshot Serengeti burst SER_S11#M11#1#2118 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S1_F12_1_267",
+   "source": "Snapshot Serengeti burst SER_S1#F12#1#267 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "elephant"
+   }
+  },
+  {
+   "id": "SER_S4_H09_1_56",
+   "source": "Snapshot Serengeti burst SER_S4#H09#1#56 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "impala"
+   }
+  },
+  {
+   "id": "SER_S3_H03_11_123",
+   "source": "Snapshot Serengeti burst SER_S3#H03#11#123 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "buffalo"
+   }
+  },
+  {
+   "id": "SER_S5_C10_1_127",
+   "source": "Snapshot Serengeti burst SER_S5#C10#1#127 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "buffalo"
+   }
+  },
+  {
+   "id": "SER_S4_U13_2_870",
+   "source": "Snapshot Serengeti burst SER_S4#U13#2#870 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "lion"
+   }
+  },
+  {
+   "id": "SER_S2_O06_2_238",
+   "source": "Snapshot Serengeti burst SER_S2#O06#2#238 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "topi"
+   }
+  },
+  {
+   "id": "SER_S5_P03_3_2345",
+   "source": "Snapshot Serengeti burst SER_S5#P03#3#2345 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "spotted_hyena"
+   }
+  },
+  {
+   "id": "SER_S5_F03_3_29",
+   "source": "Snapshot Serengeti burst SER_S5#F03#3#29 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "grants_gazelle"
+   }
+  },
+  {
+   "id": "SER_S1_Q11_2_143",
+   "source": "Snapshot Serengeti burst SER_S1#Q11#2#143 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "spotted_hyena"
+   }
+  },
+  {
+   "id": "SER_S1_L07_1_8",
+   "source": "Snapshot Serengeti burst SER_S1#L07#1#8 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "wildebeest"
+   }
+  },
+  {
+   "id": "SER_S6_F06_2_35",
+   "source": "Snapshot Serengeti burst SER_S6#F06#2#35 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "elephant"
+   }
+  },
+  {
+   "id": "SER_S5_L04_1_197",
+   "source": "Snapshot Serengeti burst SER_S5#L04#1#197 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "wildebeest"
+   }
+  },
+  {
+   "id": "SER_S6_H02_2_820",
+   "source": "Snapshot Serengeti burst SER_S6#H02#2#820 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "topi"
+   }
+  },
+  {
+   "id": "SER_S3_O09_12_1234",
+   "source": "Snapshot Serengeti burst SER_S3#O09#12#1234 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S1_L12_1_505",
+   "source": "Snapshot Serengeti burst SER_S1#L12#1#505 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "spotted_hyena"
+   }
+  },
+  {
+   "id": "SER_S1_K03_1_43",
+   "source": "Snapshot Serengeti burst SER_S1#K03#1#43 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "topi"
+   }
+  },
+  {
+   "id": "SER_S2_J08_3_381",
+   "source": "Snapshot Serengeti burst SER_S2#J08#3#381 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S10_B13_1_1038",
+   "source": "Snapshot Serengeti burst SER_S10#B13#1#1038 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S5_L05_1_92",
+   "source": "Snapshot Serengeti burst SER_S5#L05#1#92 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "buffalo"
+   }
+  },
+  {
+   "id": "SER_S1_T13_1_1750",
+   "source": "Snapshot Serengeti burst SER_S1#T13#1#1750 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "giraffe"
+   }
+  },
+  {
+   "id": "SER_S3_K04_11_182",
+   "source": "Snapshot Serengeti burst SER_S3#K04#11#182 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "thomsons_gazelle"
+   }
+  },
+  {
+   "id": "SER_S8_H07_3_1095",
+   "source": "Snapshot Serengeti burst SER_S8#H07#3#1095 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S2_O12_2_1203",
+   "source": "Snapshot Serengeti burst SER_S2#O12#2#1203 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "impala"
+   }
+  },
+  {
+   "id": "SER_S5_Q11_3_161",
+   "source": "Snapshot Serengeti burst SER_S5#Q11#3#161 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "hartebeest"
+   }
+  },
+  {
+   "id": "SER_S7_R08_1_711",
+   "source": "Snapshot Serengeti burst SER_S7#R08#1#711 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S2_G04_4_216",
+   "source": "Snapshot Serengeti burst SER_S2#G04#4#216 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "impala"
+   }
+  },
+  {
+   "id": "SER_S5_G01_2_113",
+   "source": "Snapshot Serengeti burst SER_S5#G01#2#113 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "elephant"
+   }
+  },
+  {
+   "id": "SER_S3_K11_12_8",
+   "source": "Snapshot Serengeti burst SER_S3#K11#12#8 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "buffalo"
+   }
+  },
+  {
+   "id": "SER_S6_R09_2_35",
+   "source": "Snapshot Serengeti burst SER_S6#R09#2#35 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "giraffe"
+   }
+  },
+  {
+   "id": "SER_S2_D03_2_40",
+   "source": "Snapshot Serengeti burst SER_S2#D03#2#40 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "giraffe"
+   }
+  },
+  {
+   "id": "SER_S6_B05_1_557",
+   "source": "Snapshot Serengeti burst SER_S6#B05#1#557 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S2_L05_1_10",
+   "source": "Snapshot Serengeti burst SER_S2#L05#1#10 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "elephant"
+   }
+  },
+  {
+   "id": "SER_S2_L05_4_263",
+   "source": "Snapshot Serengeti burst SER_S2#L05#4#263 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "warthog"
+   }
+  },
+  {
+   "id": "SER_S11_M11_2_2744",
+   "source": "Snapshot Serengeti burst SER_S11#M11#2#2744 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S9_F09_3_1652",
+   "source": "Snapshot Serengeti burst SER_S9#F09#3#1652 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S1_K03_1_29",
+   "source": "Snapshot Serengeti burst SER_S1#K03#1#29 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "zebra"
+   }
+  },
+  {
+   "id": "SER_S3_M03_11_172",
+   "source": "Snapshot Serengeti burst SER_S3#M03#11#172 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "warthog"
+   }
+  },
+  {
+   "id": "SER_S8_J12_1_173",
+   "source": "Snapshot Serengeti burst SER_S8#J12#1#173 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S4_N06_1_222",
+   "source": "Snapshot Serengeti burst SER_S4#N06#1#222 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "grants_gazelle"
+   }
+  },
+  {
+   "id": "SER_S3_O10_12_77",
+   "source": "Snapshot Serengeti burst SER_S3#O10#12#77 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "wildebeest"
+   }
+  },
+  {
+   "id": "SER_S5_N10_3_1943",
+   "source": "Snapshot Serengeti burst SER_S5#N10#3#1943 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S5_D07_2_80",
+   "source": "Snapshot Serengeti burst SER_S5#D07#2#80 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "thomsons_gazelle"
+   }
+  },
+  {
+   "id": "SER_S9_F11_3_677",
+   "source": "Snapshot Serengeti burst SER_S9#F11#3#677 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S2_C06_3_873",
+   "source": "Snapshot Serengeti burst SER_S2#C06#3#873 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S1_S11_1_111",
+   "source": "Snapshot Serengeti burst SER_S1#S11#1#111 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "spotted_hyena"
+   }
+  },
+  {
+   "id": "SER_S2_D10_2_57",
+   "source": "Snapshot Serengeti burst SER_S2#D10#2#57 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S6_K10_1_10",
+   "source": "Snapshot Serengeti burst SER_S6#K10#1#10 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "zebra"
+   }
+  },
+  {
+   "id": "SER_S2_T12_2_95",
+   "source": "Snapshot Serengeti burst SER_S2#T12#2#95 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "wildebeest"
+   }
+  },
+  {
+   "id": "SER_S2_N09_1_21",
+   "source": "Snapshot Serengeti burst SER_S2#N09#1#21 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "lion"
+   }
+  },
+  {
+   "id": "SER_S5_J03_3_222",
+   "source": "Snapshot Serengeti burst SER_S5#J03#3#222 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "hartebeest"
+   }
+  },
+  {
+   "id": "SER_S2_H06_3_180",
+   "source": "Snapshot Serengeti burst SER_S2#H06#3#180 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "thomsons_gazelle"
+   }
+  },
+  {
+   "id": "SER_S7_O12_3_2214",
+   "source": "Snapshot Serengeti burst SER_S7#O12#3#2214 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S1_C06_3_516",
+   "source": "Snapshot Serengeti burst SER_S1#C06#3#516 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "spotted_hyena"
+   }
+  },
+  {
+   "id": "SER_S10_G05_2_26",
+   "source": "Snapshot Serengeti burst SER_S10#G05#2#26 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S6_G05_2_6",
+   "source": "Snapshot Serengeti burst SER_S6#G05#2#6 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "giraffe"
+   }
+  },
+  {
+   "id": "SER_S5_G06_1_218",
+   "source": "Snapshot Serengeti burst SER_S5#G06#1#218 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "warthog"
+   }
+  },
+  {
+   "id": "SER_S8_D10_2_511",
+   "source": "Snapshot Serengeti burst SER_S8#D10#2#511 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S5_L05_1_426",
+   "source": "Snapshot Serengeti burst SER_S5#L05#1#426 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "warthog"
+   }
+  },
+  {
+   "id": "SER_S5_P10_1_242",
+   "source": "Snapshot Serengeti burst SER_S5#P10#1#242 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "lion"
+   }
+  },
+  {
+   "id": "SER_S4_E06_2_184",
+   "source": "Snapshot Serengeti burst SER_S4#E06#2#184 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "topi"
+   }
+  },
+  {
+   "id": "SER_S6_B04_1_96",
+   "source": "Snapshot Serengeti burst SER_S6#B04#1#96 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "hartebeest"
+   }
+  },
+  {
+   "id": "SER_S5_E09_2_117",
+   "source": "Snapshot Serengeti burst SER_S5#E09#2#117 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S6_N13_1_59",
+   "source": "Snapshot Serengeti burst SER_S6#N13#1#59 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "hartebeest"
+   }
+  },
+  {
+   "id": "SER_S5_J12_1_280",
+   "source": "Snapshot Serengeti burst SER_S5#J12#1#280 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "grants_gazelle"
+   }
+  },
+  {
+   "id": "SER_S9_K11_1_415",
+   "source": "Snapshot Serengeti burst SER_S9#K11#1#415 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S1_N06_1_101",
+   "source": "Snapshot Serengeti burst SER_S1#N06#1#101 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "impala"
+   }
+  },
+  {
+   "id": "SER_S2_D08_2_663",
+   "source": "Snapshot Serengeti burst SER_S2#D08#2#663 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S5_O11_1_505",
+   "source": "Snapshot Serengeti burst SER_S5#O11#1#505 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S4_J03_2_258",
+   "source": "Snapshot Serengeti burst SER_S4#J03#2#258 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "grants_gazelle"
+   }
+  },
+  {
+   "id": "SER_S6_U09_1_37",
+   "source": "Snapshot Serengeti burst SER_S6#U09#1#37 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "buffalo"
+   }
+  },
+  {
+   "id": "SER_S6_M07_2_1900",
+   "source": "Snapshot Serengeti burst SER_S6#M07#2#1900 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S3_F09_11_185",
+   "source": "Snapshot Serengeti burst SER_S3#F09#11#185 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  },
+  {
+   "id": "SER_S2_K04_2_34",
+   "source": "Snapshot Serengeti burst SER_S2#K04#2#34 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "zebra"
+   }
+  },
+  {
+   "id": "SER_S4_C02_2_220",
+   "source": "Snapshot Serengeti burst SER_S4#C02#2#220 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": true,
+    "species": "hartebeest"
+   }
+  },
+  {
+   "id": "SER_S11_E10_1_549",
+   "source": "Snapshot Serengeti burst SER_S11#E10#1#549 (LILA, CDLA-Permissive 1.0, University of Minnesota Lion Center)",
+   "gold": {
+    "animal_present": false,
+    "species": "no_animal"
+   }
+  }
+ ],
+ "question_definitions": [
+  {
+   "animal_present": {
+    "type": "noul",
+    "instructions": "Is at least one wild animal visible in any of these photos, even far away, partly hidden, very close to the lens or at night?"
+   },
+   "species": {
+    "type": "choice",
+    "instructions": "Which animal is in these photos?",
+    "criteria": {
+     "buffalo": "African buffalo",
+     "elephant": "African elephant",
+     "giraffe": "Giraffe",
+     "grants_gazelle": "Grant's gazelle",
+     "hartebeest": "Hartebeest (kongoni)",
+     "impala": "Impala",
+     "lion": "Lion",
+     "spotted_hyena": "Spotted hyena",
+     "thomsons_gazelle": "Thomson's gazelle",
+     "topi": "Topi",
+     "warthog": "Warthog",
+     "wildebeest": "Wildebeest (gnu)",
+     "zebra": "Zebra",
+     "no_animal": "No animal in any of the photos (only grass, trees, rocks, sky or darkness)"
+    }
+   }
+  }
+ ]
+}

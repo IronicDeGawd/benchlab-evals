@@ -1,0 +1,707 @@
+{
+ "set": "arc",
+ "n": 100,
+ "items": [
+  {
+   "id": "arc-242",
+   "source": "allenai/ai2_arc ARC-Challenge test row 242",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-78",
+   "source": "allenai/ai2_arc ARC-Challenge test row 78",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-97",
+   "source": "allenai/ai2_arc ARC-Challenge test row 97",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-169",
+   "source": "allenai/ai2_arc ARC-Challenge test row 169",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-253",
+   "source": "allenai/ai2_arc ARC-Challenge test row 253",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-99",
+   "source": "allenai/ai2_arc ARC-Challenge test row 99",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-236",
+   "source": "allenai/ai2_arc ARC-Challenge test row 236",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-125",
+   "source": "allenai/ai2_arc ARC-Challenge test row 125",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-100",
+   "source": "allenai/ai2_arc ARC-Challenge test row 100",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-302",
+   "source": "allenai/ai2_arc ARC-Challenge test row 302",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-273",
+   "source": "allenai/ai2_arc ARC-Challenge test row 273",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-288",
+   "source": "allenai/ai2_arc ARC-Challenge test row 288",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-292",
+   "source": "allenai/ai2_arc ARC-Challenge test row 292",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-74",
+   "source": "allenai/ai2_arc ARC-Challenge test row 74",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-374",
+   "source": "allenai/ai2_arc ARC-Challenge test row 374",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-376",
+   "source": "allenai/ai2_arc ARC-Challenge test row 376",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-346",
+   "source": "allenai/ai2_arc ARC-Challenge test row 346",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-223",
+   "source": "allenai/ai2_arc ARC-Challenge test row 223",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-20",
+   "source": "allenai/ai2_arc ARC-Challenge test row 20",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-33",
+   "source": "allenai/ai2_arc ARC-Challenge test row 33",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-132",
+   "source": "allenai/ai2_arc ARC-Challenge test row 132",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-134",
+   "source": "allenai/ai2_arc ARC-Challenge test row 134",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-380",
+   "source": "allenai/ai2_arc ARC-Challenge test row 380",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-257",
+   "source": "allenai/ai2_arc ARC-Challenge test row 257",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-130",
+   "source": "allenai/ai2_arc ARC-Challenge test row 130",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-146",
+   "source": "allenai/ai2_arc ARC-Challenge test row 146",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-263",
+   "source": "allenai/ai2_arc ARC-Challenge test row 263",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-194",
+   "source": "allenai/ai2_arc ARC-Challenge test row 194",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-243",
+   "source": "allenai/ai2_arc ARC-Challenge test row 243",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-394",
+   "source": "allenai/ai2_arc ARC-Challenge test row 394",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-354",
+   "source": "allenai/ai2_arc ARC-Challenge test row 354",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-211",
+   "source": "allenai/ai2_arc ARC-Challenge test row 211",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-332",
+   "source": "allenai/ai2_arc ARC-Challenge test row 332",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-212",
+   "source": "allenai/ai2_arc ARC-Challenge test row 212",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-106",
+   "source": "allenai/ai2_arc ARC-Challenge test row 106",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-391",
+   "source": "allenai/ai2_arc ARC-Challenge test row 391",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-198",
+   "source": "allenai/ai2_arc ARC-Challenge test row 198",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-113",
+   "source": "allenai/ai2_arc ARC-Challenge test row 113",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-392",
+   "source": "allenai/ai2_arc ARC-Challenge test row 392",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-51",
+   "source": "allenai/ai2_arc ARC-Challenge test row 51",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-201",
+   "source": "allenai/ai2_arc ARC-Challenge test row 201",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-361",
+   "source": "allenai/ai2_arc ARC-Challenge test row 361",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-34",
+   "source": "allenai/ai2_arc ARC-Challenge test row 34",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-89",
+   "source": "allenai/ai2_arc ARC-Challenge test row 89",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-320",
+   "source": "allenai/ai2_arc ARC-Challenge test row 320",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-128",
+   "source": "allenai/ai2_arc ARC-Challenge test row 128",
+   "gold": {
+    "answer": "4"
+   }
+  },
+  {
+   "id": "arc-174",
+   "source": "allenai/ai2_arc ARC-Challenge test row 174",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-383",
+   "source": "allenai/ai2_arc ARC-Challenge test row 383",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-319",
+   "source": "allenai/ai2_arc ARC-Challenge test row 319",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-381",
+   "source": "allenai/ai2_arc ARC-Challenge test row 381",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-365",
+   "source": "allenai/ai2_arc ARC-Challenge test row 365",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-307",
+   "source": "allenai/ai2_arc ARC-Challenge test row 307",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-245",
+   "source": "allenai/ai2_arc ARC-Challenge test row 245",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-290",
+   "source": "allenai/ai2_arc ARC-Challenge test row 290",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-208",
+   "source": "allenai/ai2_arc ARC-Challenge test row 208",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-49",
+   "source": "allenai/ai2_arc ARC-Challenge test row 49",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-122",
+   "source": "allenai/ai2_arc ARC-Challenge test row 122",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-147",
+   "source": "allenai/ai2_arc ARC-Challenge test row 147",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-187",
+   "source": "allenai/ai2_arc ARC-Challenge test row 187",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-18",
+   "source": "allenai/ai2_arc ARC-Challenge test row 18",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-230",
+   "source": "allenai/ai2_arc ARC-Challenge test row 230",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-370",
+   "source": "allenai/ai2_arc ARC-Challenge test row 370",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-226",
+   "source": "allenai/ai2_arc ARC-Challenge test row 226",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-190",
+   "source": "allenai/ai2_arc ARC-Challenge test row 190",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-143",
+   "source": "allenai/ai2_arc ARC-Challenge test row 143",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-218",
+   "source": "allenai/ai2_arc ARC-Challenge test row 218",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-14",
+   "source": "allenai/ai2_arc ARC-Challenge test row 14",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-371",
+   "source": "allenai/ai2_arc ARC-Challenge test row 371",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-389",
+   "source": "allenai/ai2_arc ARC-Challenge test row 389",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-48",
+   "source": "allenai/ai2_arc ARC-Challenge test row 48",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-108",
+   "source": "allenai/ai2_arc ARC-Challenge test row 108",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-248",
+   "source": "allenai/ai2_arc ARC-Challenge test row 248",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-60",
+   "source": "allenai/ai2_arc ARC-Challenge test row 60",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-141",
+   "source": "allenai/ai2_arc ARC-Challenge test row 141",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-54",
+   "source": "allenai/ai2_arc ARC-Challenge test row 54",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-21",
+   "source": "allenai/ai2_arc ARC-Challenge test row 21",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-6",
+   "source": "allenai/ai2_arc ARC-Challenge test row 6",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-85",
+   "source": "allenai/ai2_arc ARC-Challenge test row 85",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-308",
+   "source": "allenai/ai2_arc ARC-Challenge test row 308",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-118",
+   "source": "allenai/ai2_arc ARC-Challenge test row 118",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-347",
+   "source": "allenai/ai2_arc ARC-Challenge test row 347",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-110",
+   "source": "allenai/ai2_arc ARC-Challenge test row 110",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-115",
+   "source": "allenai/ai2_arc ARC-Challenge test row 115",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-261",
+   "source": "allenai/ai2_arc ARC-Challenge test row 261",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-359",
+   "source": "allenai/ai2_arc ARC-Challenge test row 359",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-309",
+   "source": "allenai/ai2_arc ARC-Challenge test row 309",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-387",
+   "source": "allenai/ai2_arc ARC-Challenge test row 387",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-297",
+   "source": "allenai/ai2_arc ARC-Challenge test row 297",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-192",
+   "source": "allenai/ai2_arc ARC-Challenge test row 192",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-260",
+   "source": "allenai/ai2_arc ARC-Challenge test row 260",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-96",
+   "source": "allenai/ai2_arc ARC-Challenge test row 96",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-17",
+   "source": "allenai/ai2_arc ARC-Challenge test row 17",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-133",
+   "source": "allenai/ai2_arc ARC-Challenge test row 133",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-156",
+   "source": "allenai/ai2_arc ARC-Challenge test row 156",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-72",
+   "source": "allenai/ai2_arc ARC-Challenge test row 72",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-306",
+   "source": "allenai/ai2_arc ARC-Challenge test row 306",
+   "gold": {
+    "answer": "D"
+   }
+  },
+  {
+   "id": "arc-262",
+   "source": "allenai/ai2_arc ARC-Challenge test row 262",
+   "gold": {
+    "answer": "A"
+   }
+  },
+  {
+   "id": "arc-353",
+   "source": "allenai/ai2_arc ARC-Challenge test row 353",
+   "gold": {
+    "answer": "C"
+   }
+  },
+  {
+   "id": "arc-159",
+   "source": "allenai/ai2_arc ARC-Challenge test row 159",
+   "gold": {
+    "answer": "B"
+   }
+  },
+  {
+   "id": "arc-37",
+   "source": "allenai/ai2_arc ARC-Challenge test row 37",
+   "gold": {
+    "answer": "B"
+   }
+  }
+ ],
+ "question_definitions": "per item (the question text is the dataset item itself); fetch with the build script"
+}

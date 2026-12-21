@@ -1,0 +1,214 @@
+diff --git a/ledgerctl/cli.py b/ledgerctl/cli.py
+index 2a3f240..e23b739 100644
+--- a/ledgerctl/cli.py
++++ b/ledgerctl/cli.py
+@@ -3,7 +3,7 @@ import argparse
+ import sys
+ 
+ from . import commands
+-from .parser import parse_text
++from .parser import is_valid_date, parse_text
+ 
+ 
+ def build_parser():
+@@ -12,18 +12,39 @@ def build_parser():
+     sub = ap.add_subparsers(dest="command", required=True)
+     b = sub.add_parser("balance")
+     b.add_argument("prefix", nargs="?")
+-    # TODO: --all, --from, --to; and the register and check subcommands
++    b.add_argument("--all", action="store_true")
++    r = sub.add_parser("register")
++    r.add_argument("account")
++    for p in (b, r):
++        p.add_argument("--from", dest="start")
++        p.add_argument("--to", dest="end")
++    sub.add_parser("check")
+     return ap
+ 
+ 
+ def main(argv=None):
+     args = build_parser().parse_args(argv)
+-    # TODO: unreadable file -> "error: cannot read FILE", exit 2
+-    with open(args.file, encoding="utf-8") as f:
+-        txns, errors = parse_text(f.read())
+-    # TODO: report errors as FILE:LINE: MESSAGE on stderr and exit 1
++    for value in (getattr(args, "start", None), getattr(args, "end", None)):
++        if value is not None and not is_valid_date(value):
++            print("error: bad date %r" % value, file=sys.stderr)
++            return 2
++    try:
++        with open(args.file, encoding="utf-8") as f:
++            text = f.read()
++    except (OSError, UnicodeDecodeError):
++        print("error: cannot read %s" % args.file, file=sys.stderr)
++        return 2
++    txns, errors = parse_text(text)
++    if errors:
++        for lineno, msg in sorted(errors):
++            print("%s:%d: %s" % (args.file, lineno, msg), file=sys.stderr)
++        return 1
+     if args.command == "balance":
+-        for line in commands.balance(txns, args.prefix):
+-            print(line)
+-    # TODO: register, check
++        lines = commands.balance(txns, args.prefix, args.all, args.start, args.end)
++    elif args.command == "register":
++        lines = commands.register(txns, args.account, args.start, args.end)
++    else:
++        lines = commands.check(txns)
++    for line in lines:
++        print(line)
+     return 0
+diff --git a/ledgerctl/commands.py b/ledgerctl/commands.py
+index 8753fbd..13c37fe 100644
+--- a/ledgerctl/commands.py
++++ b/ledgerctl/commands.py
+@@ -2,13 +2,23 @@
+ from .money import format_cents
+ 
+ 
+-def balance(txns, prefix=None):
+-    # TODO: PREFIX filtering, --all, --from/--to (see SPEC.md); only the plain report works so far
++def matches(account, prefix):
++    return prefix is None or account == prefix or account.startswith(prefix + ":")
++
++
++def in_range(date, start, end):
++    return (start is None or date >= start) and (end is None or date <= end)
++
++
++def balance(txns, prefix=None, show_all=False, start=None, end=None):
+     totals = {}
+     for t in txns:
++        if not in_range(t.date, start, end):
++            continue
+         for p in t.postings:
+-            totals[p.account] = totals.get(p.account, 0) + p.cents
+-    rows = sorted((a, c) for a, c in totals.items() if c != 0)
++            if matches(p.account, prefix):
++                totals[p.account] = totals.get(p.account, 0) + p.cents
++    rows = sorted((a, c) for a, c in totals.items() if show_all or c != 0)
+     if not rows:
+         return []
+     lines = ["%12s  %s" % (format_cents(c), a) for a, c in rows]
+@@ -17,11 +27,18 @@ def balance(txns, prefix=None):
+     return lines
+ 
+ 
+-def register(txns, account):
+-    # TODO
+-    raise NotImplementedError
++def register(txns, account, start=None, end=None):
++    lines = []
++    running = 0
++    for t in sorted(txns, key=lambda t: t.date):
++        if not in_range(t.date, start, end):
++            continue
++        for p in t.postings:
++            if matches(p.account, account):
++                running += p.cents
++                lines.append("%s  %-20.20s  %10s  %10s" % (t.date, t.description, format_cents(p.cents), format_cents(running)))
++    return lines
+ 
+ 
+ def check(txns):
+-    # TODO
+-    raise NotImplementedError
++    return ["ok: %d transactions" % len(txns)]
+diff --git a/ledgerctl/parser.py b/ledgerctl/parser.py
+index 76dfeb0..2f0114a 100644
+--- a/ledgerctl/parser.py
++++ b/ledgerctl/parser.py
+@@ -1,24 +1,35 @@
+ """Ledger text -> (transactions, errors). errors is a list of (line_number, message)."""
++import datetime
+ import re
+ 
+ from .model import Posting, Transaction
+-from .money import parse_cents
++from .money import format_cents, parse_cents
+ 
+ _SEP = re.compile(r"\t|\s{2,}")
++_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
++
++
++def is_valid_date(word):
++    if not _DATE.match(word):
++        return False
++    try:
++        datetime.date.fromisoformat(word)
++    except ValueError:
++        return False
++    return True
+ 
+ 
+ def parse_text(text):
+     txns = []
+     errors = []
+-    cur = None
++    cur = None  # [transaction, skip, bad]
+ 
+     def finish():
+         nonlocal cur
+         if cur is not None:
+-            # TODO: validate the transaction before keeping it (see "Errors" in SPEC.md):
+-            # fewer than two postings, more than one posting without an amount,
+-            # filling in the one missing amount, and the sum-to-zero check.
+-            txns.append(cur)
++            t, skip, bad = cur
++            if not skip and not bad:
++                _validate(t, txns, errors)
+         cur = None
+ 
+     for lineno, raw in enumerate(text.splitlines(), 1):
+@@ -29,18 +40,44 @@ def parse_text(text):
+             continue
+         if raw[0] in " \t":
+             if cur is None:
+-                # TODO: report "unexpected line"
++                errors.append((lineno, "unexpected line"))
++                continue
++            if cur[1]:
+                 continue
+             parts = _SEP.split(raw.strip(), maxsplit=1)
+             cents = None
+             if len(parts) == 2:
+-                # TODO: an invalid amount must be reported as an error, not crash
+-                cents = parse_cents(parts[1].strip())
+-            cur.postings.append(Posting(parts[0], cents, lineno))
++                try:
++                    cents = parse_cents(parts[1].strip())
++                except ValueError:
++                    errors.append((lineno, "bad amount %r" % parts[1].strip()))
++                    cur[2] = True
++                    continue
++            cur[0].postings.append(Posting(parts[0], cents, lineno))
+         else:
+             finish()
+             words = raw.split(None, 1)
+-            # TODO: the first word must be a valid YYYY-MM-DD calendar date
+-            cur = Transaction(words[0], words[1].strip() if len(words) > 1 else "", lineno)
++            if not is_valid_date(words[0]):
++                errors.append((lineno, "invalid date %r" % words[0]))
++                cur = [None, True, False]
++                continue
++            cur = [Transaction(words[0], words[1].strip() if len(words) > 1 else "", lineno), False, False]
+     finish()
+     return txns, errors
++
++
++def _validate(t, txns, errors):
++    if len(t.postings) < 2:
++        errors.append((t.line, "transaction has fewer than two postings"))
++        return
++    missing = [p for p in t.postings if p.cents is None]
++    if len(missing) > 1:
++        errors.append((t.line, "more than one posting without amount"))
++        return
++    if missing:
++        missing[0].cents = -sum(p.cents for p in t.postings if p.cents is not None)
++    total = sum(p.cents for p in t.postings)
++    if total != 0:
++        errors.append((t.line, "unbalanced transaction (off by %s)" % format_cents(total)))
++        return
++    txns.append(t)

@@ -1,0 +1,6 @@
+# number: X1
+# customer: C
+# region: TX
+# discount: NOPE
+sku,description,qty,unit_price
+A,Thing,1,2.00

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "h01-receipt-cafe",
+  "file": "h01-receipt-cafe.jpg",
+  "task": "kie",
+  "gt_files": [
+   "h01-receipt-cafe.json"
+  ],
+  "notes": "Real phone photo, CORD v2 test #14 (CC BY 4.0)"
+ },
+ {
+  "id": "h02-receipt-thai",
+  "file": "h02-receipt-thai.jpg",
+  "task": "kie",
+  "gt_files": [
+   "h02-receipt-thai.json"
+  ],
+  "notes": "Real phone photo, CORD v2 test #20 (CC BY 4.0)"
+ },
+ {
+  "id": "h03-receipt-dimsum",
+  "file": "h03-receipt-dimsum.jpg",
+  "task": "kie",
+  "gt_files": [
+   "h03-receipt-dimsum.json"
+  ],
+  "notes": "Real phone photo, CORD v2 test #38 (CC BY 4.0); GT fix: CORD labels item 4 \"DF Fish Fillet Garlc\", the receipt prints \"Garlic\""
+ },
+ {
+  "id": "h04-book-scan",
+  "file": "h04-book-scan.jpg",
+  "task": "parse",
+  "gt_files": [
+   "h04-book-scan.md"
+  ],
+  "notes": "Real scan, 'A modern Hercules' p.103 (IA), validated Wikisource text; running head not in GT"
+ },
+ {
+  "id": "h05-newspaper-scan",
+  "file": "h05-newspaper-scan.jpg",
+  "task": "parse",
+  "gt_files": [
+   "h05-newspaper-scan.md"
+  ],
+  "notes": "Real 1928 NYT ad scan (NARA 187095), validated Wikisource text"
+ },
+ {
+  "id": "h06-letter",
+  "file": "h06-letter.jpg",
+  "task": "parse",
+  "gt_files": [
+   "h06-letter.md"
+  ],
+  "notes": "Real 1924 typed letter with handwritten P.S. and bleed-through (Lovecraft), validated Wikisource text"
+ },
+ {
+  "id": "h07-rough-photo",
+  "file": "h07-rough-photo.jpg",
+  "task": "parse",
+  "gt_files": [
+   "h07-rough-photo.md"
+  ],
+  "notes": "Newspaper page 10 shot badly: steep angle, curl, dim light, hand shadow, shake, 1700px, JPEG q40"
+ },
+ {
+  "id": "h08-lowres-screenshot",
+  "file": "h08-lowres-screenshot.jpg",
+  "task": "parse",
+  "gt_files": [
+   "h08-lowres-screenshot.md"
+  ],
+  "notes": "Screenshot page 06 at 1024x640, JPEG q35"
+ }
+]

@@ -1,0 +1,168 @@
+{
+ "set": "present",
+ "n": 40,
+ "items": [
+  {
+   "id": "000000357978",
+   "source": "COCO val2017 image 357978 (http://images.cocodataset.org/val2017/000000357978.jpg, license id 6)"
+  },
+  {
+   "id": "000000073326",
+   "source": "COCO val2017 image 73326 (http://images.cocodataset.org/val2017/000000073326.jpg, license id 1)"
+  },
+  {
+   "id": "000000338560",
+   "source": "COCO val2017 image 338560 (http://images.cocodataset.org/val2017/000000338560.jpg, license id 4)"
+  },
+  {
+   "id": "000000495146",
+   "source": "COCO val2017 image 495146 (http://images.cocodataset.org/val2017/000000495146.jpg, license id 4)"
+  },
+  {
+   "id": "000000468954",
+   "source": "COCO val2017 image 468954 (http://images.cocodataset.org/val2017/000000468954.jpg, license id 3)"
+  },
+  {
+   "id": "000000424162",
+   "source": "COCO val2017 image 424162 (http://images.cocodataset.org/val2017/000000424162.jpg, license id 3)"
+  },
+  {
+   "id": "000000096001",
+   "source": "COCO val2017 image 96001 (http://images.cocodataset.org/val2017/000000096001.jpg, license id 3)"
+  },
+  {
+   "id": "000000361238",
+   "source": "COCO val2017 image 361238 (http://images.cocodataset.org/val2017/000000361238.jpg, license id 2)"
+  },
+  {
+   "id": "000000431876",
+   "source": "COCO val2017 image 431876 (http://images.cocodataset.org/val2017/000000431876.jpg, license id 2)"
+  },
+  {
+   "id": "000000509824",
+   "source": "COCO val2017 image 509824 (http://images.cocodataset.org/val2017/000000509824.jpg, license id 4)"
+  },
+  {
+   "id": "000000416104",
+   "source": "COCO val2017 image 416104 (http://images.cocodataset.org/val2017/000000416104.jpg, license id 3)"
+  },
+  {
+   "id": "000000337055",
+   "source": "COCO val2017 image 337055 (http://images.cocodataset.org/val2017/000000337055.jpg, license id 3)"
+  },
+  {
+   "id": "000000447917",
+   "source": "COCO val2017 image 447917 (http://images.cocodataset.org/val2017/000000447917.jpg, license id 1)"
+  },
+  {
+   "id": "000000215114",
+   "source": "COCO val2017 image 215114 (http://images.cocodataset.org/val2017/000000215114.jpg, license id 1)"
+  },
+  {
+   "id": "000000356428",
+   "source": "COCO val2017 image 356428 (http://images.cocodataset.org/val2017/000000356428.jpg, license id 1)"
+  },
+  {
+   "id": "000000477288",
+   "source": "COCO val2017 image 477288 (http://images.cocodataset.org/val2017/000000477288.jpg, license id 4)"
+  },
+  {
+   "id": "000000405306",
+   "source": "COCO val2017 image 405306 (http://images.cocodataset.org/val2017/000000405306.jpg, license id 2)"
+  },
+  {
+   "id": "000000438017",
+   "source": "COCO val2017 image 438017 (http://images.cocodataset.org/val2017/000000438017.jpg, license id 1)"
+  },
+  {
+   "id": "000000441586",
+   "source": "COCO val2017 image 441586 (http://images.cocodataset.org/val2017/000000441586.jpg, license id 1)"
+  },
+  {
+   "id": "000000017182",
+   "source": "COCO val2017 image 17182 (http://images.cocodataset.org/val2017/000000017182.jpg, license id 4)"
+  },
+  {
+   "id": "000000488251",
+   "source": "COCO val2017 image 488251 (http://images.cocodataset.org/val2017/000000488251.jpg, license id 3)"
+  },
+  {
+   "id": "000000186624",
+   "source": "COCO val2017 image 186624 (http://images.cocodataset.org/val2017/000000186624.jpg, license id 4)"
+  },
+  {
+   "id": "000000108253",
+   "source": "COCO val2017 image 108253 (http://images.cocodataset.org/val2017/000000108253.jpg, license id 1)"
+  },
+  {
+   "id": "000000035770",
+   "source": "COCO val2017 image 35770 (http://images.cocodataset.org/val2017/000000035770.jpg, license id 2)"
+  },
+  {
+   "id": "000000447169",
+   "source": "COCO val2017 image 447169 (http://images.cocodataset.org/val2017/000000447169.jpg, license id 1)"
+  },
+  {
+   "id": "000000572388",
+   "source": "COCO val2017 image 572388 (http://images.cocodataset.org/val2017/000000572388.jpg, license id 3)"
+  },
+  {
+   "id": "000000082986",
+   "source": "COCO val2017 image 82986 (http://images.cocodataset.org/val2017/000000082986.jpg, license id 2)"
+  },
+  {
+   "id": "000000530820",
+   "source": "COCO val2017 image 530820 (http://images.cocodataset.org/val2017/000000530820.jpg, license id 3)"
+  },
+  {
+   "id": "000000364297",
+   "source": "COCO val2017 image 364297 (http://images.cocodataset.org/val2017/000000364297.jpg, license id 3)"
+  },
+  {
+   "id": "000000398742",
+   "source": "COCO val2017 image 398742 (http://images.cocodataset.org/val2017/000000398742.jpg, license id 4)"
+  },
+  {
+   "id": "000000119911",
+   "source": "COCO val2017 image 119911 (http://images.cocodataset.org/val2017/000000119911.jpg, license id 1)"
+  },
+  {
+   "id": "000000407825",
+   "source": "COCO val2017 image 407825 (http://images.cocodataset.org/val2017/000000407825.jpg, license id 1)"
+  },
+  {
+   "id": "000000189820",
+   "source": "COCO val2017 image 189820 (http://images.cocodataset.org/val2017/000000189820.jpg, license id 5)"
+  },
+  {
+   "id": "000000100510",
+   "source": "COCO val2017 image 100510 (http://images.cocodataset.org/val2017/000000100510.jpg, license id 4)"
+  },
+  {
+   "id": "000000533536",
+   "source": "COCO val2017 image 533536 (http://images.cocodataset.org/val2017/000000533536.jpg, license id 3)"
+  },
+  {
+   "id": "000000386879",
+   "source": "COCO val2017 image 386879 (http://images.cocodataset.org/val2017/000000386879.jpg, license id 3)"
+  },
+  {
+   "id": "000000575970",
+   "source": "COCO val2017 image 575970 (http://images.cocodataset.org/val2017/000000575970.jpg, license id 2)"
+  },
+  {
+   "id": "000000398237",
+   "source": "COCO val2017 image 398237 (http://images.cocodataset.org/val2017/000000398237.jpg, license id 3)"
+  },
+  {
+   "id": "000000462614",
+   "source": "COCO val2017 image 462614 (http://images.cocodataset.org/val2017/000000462614.jpg, license id 4)"
+  },
+  {
+   "id": "000000209757",
+   "source": "COCO val2017 image 209757 (http://images.cocodataset.org/val2017/000000209757.jpg, license id 4)"
+  }
+ ],
+ "question_definitions": "per item (the question text is the dataset item itself); fetch with the build script",
+ "labels": "not included: the labels come from the dataset itself; build_sets.py writes them into data/<set>/manifest.json when you fetch it"
+}

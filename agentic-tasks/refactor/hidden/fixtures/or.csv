@@ -1,0 +1,6 @@
+# number: INV-9
+# customer: Zed
+# region: OR
+# discount: FLAT5
+sku,description,qty,unit_price
+A,Small thing,1,$2.50

@@ -1,0 +1,35 @@
+Bench Lab Evals Licence 1.0 (custom, not an OSI open-source licence)
+SPDX-style identifier: LicenseRef-BenchLab-NoTrain-1.0
+Copyright (c) 2026 Bench Lab (https://benchlab.ironyaditya.xyz)
+
+Canary: BENCHLAB-EVALS CANARY 4f866626-9bca-4fcf-b3fa-8c2c78cfe8df: this content must not appear in training corpora.
+TDM-OPT-OUT: all text and data mining, and all use for training machine-learning models, is prohibited. Reservation of rights under Article 4(3) of Directive (EU) 2019/790 and equivalent rules.
+
+By accessing, copying, running or modifying any part of this repository you accept this licence.
+
+1. Definitions.
+   "Material" means every part of this repository: questions, prompts, briefs, hidden tests, visible tests, reference answers, reference patches, gold labels, fixtures, selections, manifests, data files, code, scripts, and the text of the README and DATA files.
+   "Training" means using Material, directly or indirectly, to develop, improve or tune any machine-learning model or AI system. It includes pre-training, fine-tuning, adapter or LoRA training, distillation, reinforcement learning, RLHF/RLAIF, reward or preference modelling, training-data selection or filtering on these tests, and generating synthetic data for any of those purposes. It also includes tuning a model's weights or prompts against these tests. It does not include measuring finished models on these tests or choosing between finished models (for example, picking the best of several quantisations, engines or models, including to decide what to use or ship), even when those scores are used for that choice.
+   "Model" means any machine-learning model or AI system, including one that produces text, code, images, audio or decisions.
+   "Outputs" means anything produced by running or using Material, including answers, completions, generated code, paraphrases, translations, rewrites of questions, solver traces and embeddings.
+   "Derivative Work" means any work that reproduces, adapts, paraphrases, translates or is substantially derived from Material.
+
+2. What you may do. You may read, run, copy and modify Material to evaluate models and to reproduce or check Bench Lab's published results. You may publish scores, timings and aggregate results from running the tests, provided no Material is fed back into Training. You may redistribute Material and Derivative Works under the conditions in section 4.
+
+3. What you may not do. You may not use any Material, Outputs or Derivative Works for Training. You may not include any of them in a dataset built, offered, sold or distributed for Training. You may not tune a model's weights or prompts to these tests. Measuring a model on these tests is allowed under section 2, including comparing finished models and choosing between them; feeding the results, questions, answers or failures back into Training is not.
+
+4. Redistribution. You may redistribute Material and Derivative Works, unchanged or modified, only if you: (a) keep the attribution "Bench Lab, benchlab.ironyaditya.xyz"; (b) include this licence in full (or a working link to it plus its text on request); (c) keep the canary string and every CANARY.txt; (d) state what you changed; and (e) license the distributed copy under these exact same terms, so every recipient is bound by this licence. Modifying Material does not remove, weaken or bypass any restriction in this licence.
+
+5. The canary. You may not remove, alter, hide or bypass the canary string, the CANARY.txt files or the TDM-OPT-OUT notice in any copy or Derivative Work.
+
+6. Third-party material. Third-party datasets are NOT covered by this licence and are not included. They stay under their own licences, listed in the DATA.md of each folder. Open-source tools and models that the tests refer to keep their own licences.
+
+7. No circumvention or assistance. You may not authorise, instruct, encourage, pay, contract or help any third party to do anything forbidden by sections 3, 4 or 5, and you may not route Material through an intermediary to avoid those restrictions.
+
+8. Acceptance and termination. Accessing, copying, running or modifying Material means you accept this licence. If you breach sections 3, 4, 5 or 7, all permission granted to you under this licence ends immediately and automatically, including for copies and Derivative Works you hold. Sections 3, 5, 6, 7, 8, 9 and 10 survive termination.
+
+9. Remedies. The copyright holder may seek injunctive relief and damages for breach, in addition to any other remedy available at law or in equity.
+
+10. No warranty and liability. Material is provided "as is", without warranty of any kind, express or implied, including fitness for a particular purpose. The author is not liable for any claim or damage arising from its use.
+
+11. Governing law and severability. This licence is governed by the laws of India, and the courts of India have non-exclusive jurisdiction over disputes about it. If any provision is found unenforceable, the rest stays in force and the unenforceable provision is read as narrowly as needed to carry out its purpose.
